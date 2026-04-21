@@ -1,0 +1,32 @@
+{
+	"name": "tldraw-datasets",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Snapshot history datasets from tldraw rooms, with tools to diff, reconstruct, and render them.",
+	"type": "module",
+	"scripts": {
+		"cli": "tsx bin/cli.ts",
+		"build-diffs": "tsx bin/build-diffs.ts",
+		"reconstruct": "tsx bin/reconstruct.ts",
+		"render-screenshots": "tsx bin/render-screenshots.ts",
+		"build-thumbnails": "tsx bin/build-thumbnails.ts",
+		"renderer:dev": "vite --config renderer/vite.config.ts",
+		"renderer:build": "vite --config renderer/vite.config.ts build"
+	},
+	"dependencies": {
+		"react": "^19.0.0",
+		"react-dom": "^19.0.0",
+		"tldraw": "next"
+	},
+	"devDependencies": {
+		"@types/node": "^22.0.0",
+		"@types/react": "^19.0.0",
+		"@types/react-dom": "^19.0.0",
+		"@vitejs/plugin-react": "^5.0.0",
+		"playwright": "^1.52.0",
+		"tsx": "^4.21.0",
+		"typescript": "^5.7.0",
+		"vite": "^7.0.0"
+	},
+	"packageManager": "yarn@4.9.2"
+}

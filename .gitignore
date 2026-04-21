@@ -1,0 +1,17 @@
+node_modules
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.yarn/install-state.gz
+.pnp.*
+yarn-error.log
+*.log
+
+dist
+.vite
+.DS_Store
+
+# keep data/ committed — the whole point of this repo
