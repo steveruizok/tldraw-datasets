@@ -1,0 +1,17 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:43i1ZtnDVTWDfgMewYgky",
+      "x": 327.921875,
+      "y": 229.84765625,
+      "props": {
+        "w": 505.43359375,
+        "h": 733.5234375,
+        "color": "grey",
+        "fill": "fill"
+      }
+    }
+  ],
+  "removed": []
+}

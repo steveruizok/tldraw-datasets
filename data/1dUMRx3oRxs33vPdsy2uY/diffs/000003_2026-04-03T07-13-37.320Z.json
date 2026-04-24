@@ -1,0 +1,47 @@
+{
+  "added": [
+    {
+      "x": 290.61328125,
+      "y": 188.3671875,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:0yrdBFrfWHlBJPz2Csk2T",
+      "type": "geo",
+      "props": {
+        "w": 578.08984375,
+        "h": 801.5390625,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "a1JDdziG",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "document:document",
+      "name": "ebook"
+    }
+  ],
+  "removed": []
+}

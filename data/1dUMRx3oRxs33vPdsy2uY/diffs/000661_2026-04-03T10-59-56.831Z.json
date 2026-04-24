@@ -1,0 +1,33 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:2vFFVPHYefXz34XpiRVJ0",
+      "x": 278.8889623559392,
+      "y": 2109.761952932827,
+      "opacity": 1,
+      "props": {
+        "color": "black",
+        "w": 188.7109375,
+        "scale": 1.554906798533747,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "View definition"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

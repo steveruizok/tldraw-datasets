@@ -1,0 +1,15 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:GRS2VmmngjP1UnIHQzbfc",
+      "props": {
+        "end": {
+          "x": 161.3491257048923,
+          "y": 1.7763568394002505e-15
+        }
+      }
+    }
+  ],
+  "removed": []
+}

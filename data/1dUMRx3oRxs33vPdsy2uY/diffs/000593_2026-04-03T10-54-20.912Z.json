@@ -1,0 +1,57 @@
+{
+  "added": [
+    {
+      "x": 845.7366719107147,
+      "y": 2013.5018725726284,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:qUM3Au3O8i0SOTFLbJCuu",
+      "type": "geo",
+      "props": {
+        "w": 46.04228117857065,
+        "h": 46.04228117857065,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b1bhe6Trl",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:p_F9aOhLuEvmtenqEriWg",
+      "x": 354.21586025633235,
+      "y": 2033.8817477400144,
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AAB7MAAAriv2NAAAHzUKOQAAPTikOgAAKTgpPAAAmjlmPQAAhTkKPQAAmjXNOgAAjzZmOgAAADgAPAAA7DU9OgAAcTUpOAAAADQAOAAAwy09NgAAHy0UNgAAHy3NNAAAAAAKLwAAAAAKLwAAAABmqgAAAABmsgAAAACuswAAAABStAAAAAB7tAAAAADDtQAAeyyFtwAAzTCutwAAzTA9tgAAeyyktAAAeyx7tAAAeyx7tAAAritmsgAAZioKrwAAZioKrwAAZioKrwAAriuuqwAAriuuqwAArifDrQAAHynDrQAAeywKrwAAZi5xsQAAKTCuswAAezCatQAAzTDDtQAAFDLNtAAAuDLstQAAHzHstQAAZjLNtAAAuDJ7tAAACjPstQAACjP2tAAAezC4sgAAKTC4sgAAri+urwAAri+urwAACi+urwAAZipmrgAAHylmqgAAHykfqQAAHyHDrQAAHyEKrwAAHykKrwAArisKrwAAZip7rAAACi8foQAAZi4foQAACi8AAAAACi8AAAAAri+uKwAAFDIUMgAAZjJSNAAAZjJSNAAAUjQpNAAAUjRSNAAAZjJSNAAAXDPsNQAAFDIfNQAAHzG4MgAAZjJxNQAAZjKaNQAACjPsNQAAuDIUNgAApDQUNgAAzTRcNwAAHzWFNwAAPTa4NgAAPTaPNgAAHzU9NgAApDSkNAAACjOkNAAAuDJ7NAAAuDJ7NAAAuDK4MgAAuDK4MgAAezBSNAAAKTBmMgAACi+uLwAAri8UMgAAKTAUMgAACi8KLwAACi8KLwAAriuupwAAAAB7sAAAAABxsQAAAAAptAAAAAAptAAAAAB7tAAAAAAUtgAAAACkuAAAUjR7vgAA9jjhvwAAXDmavQAACjuPvgAACjuFvgAAUji4vAAAADgzuwAAPTYUugAAXDMAuAAAZjJStAAAZi64sgAAeyzDrQAArqcfKQAArqsKLwAAAACuLwAAAAAKLwAAH6nDLQAAZqoKLwAAZqquKwAA"
+          }
+        ],
+        "isComplete": true
+      }
+    }
+  ],
+  "removed": []
+}

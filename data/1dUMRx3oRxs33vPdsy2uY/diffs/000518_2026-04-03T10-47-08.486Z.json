@@ -1,0 +1,52 @@
+{
+  "added": [
+    {
+      "x": 4945.75809862309,
+      "y": 2789.9641336906957,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:RBwM8G61PgnRlErFQ7s9_",
+      "type": "line",
+      "props": {
+        "dash": "draw",
+        "size": "m",
+        "color": "black",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 0
+          },
+          "a2BzHmSl": {
+            "id": "a2BzHmSl",
+            "index": "a2BzHmSl",
+            "x": 173.38449766908536,
+            "y": 1.7763568394002505e-15
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "b1DtUevNG",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:eZ4C0ivEoUjpgSO-asZmJ",
+      "opacity": 0.5,
+      "props": {
+        "points": {
+          "a2BzHmSl": {
+            "x": 395.4271250480966,
+            "y": -3.552713678800501e-15
+          }
+        }
+      }
+    }
+  ],
+  "removed": []
+}

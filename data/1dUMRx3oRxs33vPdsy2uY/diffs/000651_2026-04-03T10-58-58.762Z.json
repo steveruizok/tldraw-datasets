@@ -1,0 +1,72 @@
+{
+  "added": [
+    {
+      "x": 2269.0900804929793,
+      "y": 1646.2657676776714,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:w4cMMAxoB_F9g7OXJ8Ylp",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/ZjIAAAAAXDMAAAAAezQAAAAAZjIAAAAApDQfLQAA9jQpNAAAXDO4MgAAZjKuLwAApDSkNAAAzTS4MgAAzTQfKQAArjO4MgAACi97NAAAwzEUMgAAcTFmLgAAcTEfLQAAezBcMwAAwy3NsAAAri9ItQAAZi49tgAACi8KtwAACjOkuAAAXDPNuAAACjMztwAACjMztwAAZjL2tAAAZjL2tAAAZjL2tAAAcTHDsQAAwzHDsQAAwzHDsQAAwzHDsQAAwy3DsQAAZirDrQAAeyx7rAAAZi7NsAAAwy1xsQAArifDsQAAHy3DrQAAHy0KrwAAHyFxsQAAwy1xsQAAHy1xsQAAAABxsQAAHy0fsQAAeyzNsAAAAADNsAAAAAB7sAAAeywfrQAAHy1mrgAAHyVxsQAAHy0KrwAAeyzDrQAA"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b23Ux3Uk8",
+      "typeName": "shape"
+    },
+    {
+      "x": 2254.7542209176504,
+      "y": 1628.058819869585,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:99yfQ0SM8D9pKxyHxd3JR",
+      "type": "geo",
+      "props": {
+        "w": 36.3225352238228,
+        "h": 36.3225352238228,
+        "geo": "ellipse",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b1zzvx2xR",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

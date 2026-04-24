@@ -1,0 +1,17 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:uRBL3tTS7SYgPW0m1XXa2",
+      "x": 4673.761404391708,
+      "y": 1825.8957100727703
+    },
+    {
+      "id": "asset:2098131354",
+      "props": {
+        "src": "https://tldrawusercontent.com/P4n5tCKyI_CjjrAMAj4iI-tldrawFile"
+      }
+    }
+  ],
+  "removed": []
+}

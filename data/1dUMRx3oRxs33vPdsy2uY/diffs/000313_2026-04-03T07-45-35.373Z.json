@@ -1,0 +1,28 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:KvIHqAppeJR8KDd6kV8rb",
+      "props": {
+        "w": 292.75,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Chapter X: Lorem ipsum"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

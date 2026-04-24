@@ -1,0 +1,21 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "asset:1274900237",
+      "props": {
+        "src": "https://tldrawusercontent.com/VPVUH3tdWxfhlpbNLYMFH-Lockup-Black-png"
+      }
+    },
+    {
+      "id": "shape:jCDqKfzHpU-tVpE4bviRk",
+      "x": 712.5488640562849,
+      "y": 3884.7104757209295,
+      "props": {
+        "w": 133.46858108108108,
+        "h": 34.4375
+      }
+    }
+  ],
+  "removed": []
+}

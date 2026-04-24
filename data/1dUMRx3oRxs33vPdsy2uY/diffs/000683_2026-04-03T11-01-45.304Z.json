@@ -1,0 +1,53 @@
+{
+  "added": [
+    {
+      "x": -380.0618858796425,
+      "y": 2118.7510095481375,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:12V01jDYYGKAvSfL7WUxA",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 390.0234375,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "View dictionary entry for word"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b25tUrtyn",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:d9jae2dN7XvYFPkw1UOts",
+      "x": -44.53404601757927,
+      "y": 1647.211056026858
+    }
+  ],
+  "removed": []
+}

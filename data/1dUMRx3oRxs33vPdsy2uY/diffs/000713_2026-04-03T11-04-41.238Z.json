@@ -1,0 +1,50 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:bFlW77qrrmsprxfS1r2TJ",
+      "props": {
+        "w": 181.703125,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Search in book"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:LW2tY-4teCmEi1NMhrZ-y",
+      "props": {
+        "w": 195.359375,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Search Wikipedi"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

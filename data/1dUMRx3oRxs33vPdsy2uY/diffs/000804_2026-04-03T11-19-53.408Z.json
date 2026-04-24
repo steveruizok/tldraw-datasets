@@ -1,0 +1,28 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:_4jx8PR3rACMGMX9K6UAg",
+      "props": {
+        "w": 148.0078125,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Author of book "
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

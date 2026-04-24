@@ -1,0 +1,75 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:28NOlXBDqAsPYlan88IS_",
+      "props": {
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Picking new navigation location"
+                }
+              ]
+            },
+            {
+              "type": "bulletList",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "dir": "auto"
+                  },
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "dir": "auto"
+                      },
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "page preview"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "dir": "auto"
+                  },
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "dir": "auto"
+                      },
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "navig"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

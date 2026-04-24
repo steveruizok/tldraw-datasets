@@ -1,0 +1,41 @@
+{
+  "added": [
+    {
+      "x": 4247.374685641708,
+      "y": 1828.8657214577588,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:NthJXQgUZLr40ScBXYKsq",
+      "type": "image",
+      "props": {
+        "w": 168,
+        "h": 161,
+        "assetId": "asset:443374736",
+        "playing": true,
+        "url": "",
+        "crop": null,
+        "flipX": false,
+        "flipY": false,
+        "altText": ""
+      },
+      "parentId": "page:page",
+      "index": "b0x7kJltV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "asset:443374736",
+      "props": {
+        "src": "https://tldrawusercontent.com/tJcBIcvv_O6m69fcYxKp2-tldrawFile"
+      }
+    },
+    {
+      "id": "shape:MnzgEhxyVWt53yDFM4TYq",
+      "x": 4068.0035918917083,
+      "y": 1828.8657214577588
+    }
+  ],
+  "removed": []
+}

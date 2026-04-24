@@ -1,0 +1,35 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:H5P8eoJejMXxfETvKSfbw",
+      "x": 711.1104457184629,
+      "y": 3793.5757620118657,
+      "props": {
+        "w": 134.8046875,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Steve Ruiz"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

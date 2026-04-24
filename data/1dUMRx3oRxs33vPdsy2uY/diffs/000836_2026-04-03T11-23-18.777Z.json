@@ -1,0 +1,60 @@
+{
+  "added": [
+    {
+      "x": -445.2555934350813,
+      "y": 415.8401227037323,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 0.25,
+      "id": "shape:ea9cJsqm3u32OZkBvW9wg",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 20,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b2XCyUzjt",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:mssuGWS63EnuR30HXX8iS",
+      "x": -470.12660318606027,
+      "y": 395.4240940260256
+    },
+    {
+      "id": "shape:XTalJPwZ07EBBliR71_Zr",
+      "x": 39.23603251170721,
+      "y": 402.44277524738936
+    },
+    {
+      "id": "shape:dO9IgDtgPAZSEQi8TjTCC",
+      "x": 48.01783508492849,
+      "y": 412.21127711839654
+    },
+    {
+      "id": "shape:hcpww8h5n7D8MSVuOS01j",
+      "x": -18.739627601268467,
+      "y": 402.44277524738936
+    }
+  ],
+  "removed": [
+    "shape:5tWA5A-ktJNSJaqiC_nGh",
+    "shape:_S3ruyvhYoAbNnXNcl39f",
+    "binding:u_RYrvkievqob-fUwM_Tk"
+  ]
+}

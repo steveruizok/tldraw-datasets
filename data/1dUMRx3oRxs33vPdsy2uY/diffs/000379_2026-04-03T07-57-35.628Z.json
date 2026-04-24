@@ -1,0 +1,99 @@
+{
+  "added": [
+    {
+      "x": 5189.522081744028,
+      "y": 4531.294442921273,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:SjYx1Eibpne-TE0BBFmbI",
+      "type": "geo",
+      "props": {
+        "w": 46.04228117857065,
+        "h": 46.04228117857065,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "aKstMJXNQV",
+      "typeName": "shape"
+    },
+    {
+      "x": 5207.726061730126,
+      "y": 4549.824743470821,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:lMnMGFmTOEo0M1W9sv8BW",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/ZqoAAAAAH7GuKwAAmrW4MgAArrf2NAAAUrgKNwAAhbcKNwAAhbdcNwAAw7n2OAAAw7kpOAAAhbdcNwAAmrW4NgAAcbW4NgAAcbWaNQAAH7EfMQAAH6EpMAAArquuKwAAe6yuKwAAAACuLwAArquuLwAAKbCuKwAAZq6uJwAAw61mLgAArq+uLwAAKbCuLwAArq8pMAAAKbCuLwAAKbAfLQAAKbB7LAAAw60pMAAAHykpMAAAuDIpMAAAzTQKMwAApDTNNAAAzTTNNAAAHzVmNgAA4TYKNwAAjzYfNQAAADqkOAAArjNcMwAA7DX2NAAAPTYANAAAHzUANAAAHzVcMwAAADRxMQAAXDPNMAAAuDJ7MAAAzTApMAAAzTDNMAAAHy0pMAAAAABmLgAAriuuKwAAriuuKwAA"
+          }
+        ],
+        "color": "black",
+        "fill": "none",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": -1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b0bybaV8Z",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:ZnHtaQF2oVXxzo0bFfylp",
+      "x": 5100.6838264294065
+    },
+    {
+      "id": "shape:6VSeYcfBXvE9RIuKQ_WwG",
+      "props": {
+        "w": 130.984375,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "All results"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

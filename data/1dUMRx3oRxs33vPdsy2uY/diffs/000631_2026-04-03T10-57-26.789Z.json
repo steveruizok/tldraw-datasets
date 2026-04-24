@@ -1,0 +1,90 @@
+{
+  "added": [
+    {
+      "x": 1127.7018277865843,
+      "y": 1659.9955330669961,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:X1_L4v7zPl2Ui1MnMpQN2",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "b1ygscNEV",
+      "props": {},
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:cdQnPDMRt2aONhxSQ4Cop",
+      "x": 90.23373227889647,
+      "y": 143.4944407013345,
+      "parentId": "shape:X1_L4v7zPl2Ui1MnMpQN2",
+      "index": "a1"
+    },
+    {
+      "id": "shape:oVPqNFdYz2swNIYtaiFwQ",
+      "x": 0,
+      "y": 0,
+      "parentId": "shape:X1_L4v7zPl2Ui1MnMpQN2",
+      "index": "a2oxX8zl"
+    },
+    {
+      "id": "shape:atzT7kanVu14cVo83Ptnm",
+      "x": 6.461521976803851,
+      "y": 5.438254579504473,
+      "parentId": "shape:X1_L4v7zPl2Ui1MnMpQN2",
+      "index": "a3GYEpqV"
+    },
+    {
+      "id": "shape:QcgKpNjFzfCj7zs7BXbJK",
+      "x": 6.461521976803851,
+      "y": 54.12815006758069,
+      "parentId": "shape:X1_L4v7zPl2Ui1MnMpQN2",
+      "index": "a4hBpg8V"
+    },
+    {
+      "id": "shape:f9LKq9C5CIaCzQ8UlReYx",
+      "x": 6.461521976803851,
+      "y": 102.9917114151383,
+      "parentId": "shape:X1_L4v7zPl2Ui1MnMpQN2",
+      "index": "a5RHdjEV"
+    },
+    {
+      "id": "shape:o-BL7tiniFGFAiB2Cv5LY",
+      "x": 6.461521976803851,
+      "y": 152.25001714323503,
+      "parentId": "shape:X1_L4v7zPl2Ui1MnMpQN2",
+      "index": "a6wvdySV"
+    },
+    {
+      "id": "shape:RuF8pNTKpM7ox4FSwGtQt",
+      "x": 17.87939297585399,
+      "y": 10.724959477962102,
+      "parentId": "shape:X1_L4v7zPl2Ui1MnMpQN2",
+      "index": "a7GyATBV"
+    },
+    {
+      "id": "shape:59gOoyIg5Gr7s0Tk-Ov8r",
+      "x": 17.87939297585399,
+      "y": 59.344127050822635,
+      "parentId": "shape:X1_L4v7zPl2Ui1MnMpQN2",
+      "index": "a8I0g0FV"
+    },
+    {
+      "id": "shape:-vAERGSWnJneviOOt8OHI",
+      "x": 17.87939297585399,
+      "y": 109.46529343921588,
+      "parentId": "shape:X1_L4v7zPl2Ui1MnMpQN2",
+      "index": "a9TegbqV"
+    },
+    {
+      "id": "shape:62V85cwe0XHbQnjLKNecp",
+      "x": 17.87939297585399,
+      "y": 156.60144993781228,
+      "parentId": "shape:X1_L4v7zPl2Ui1MnMpQN2",
+      "index": "aALJ8k9V"
+    }
+  ],
+  "removed": []
+}

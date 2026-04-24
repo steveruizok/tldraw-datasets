@@ -1,0 +1,94 @@
+{
+  "added": [
+    {
+      "x": -88.43395869821154,
+      "y": 185.84711343016738,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:XXvp8y9rKwn7M9DW4zggS",
+      "type": "geo",
+      "props": {
+        "w": 188.2715315652274,
+        "h": 43.34844553555924,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "s",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:VkJWsZbeS4TpCCRw1iZMD",
+      "index": "a5zoLCIuO",
+      "typeName": "shape"
+    },
+    {
+      "x": -77.0160876991614,
+      "y": 185.84711343016738,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:nwraPNslIALqQJfKM9dbt",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 210.9765625,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Search Wikipedia"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:VkJWsZbeS4TpCCRw1iZMD",
+      "index": "a9zg7pkTd",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:lBBFmUT4uNCptdBXDLt-9",
+      "y": 256.4411823617545
+    },
+    {
+      "id": "shape:jw0QYC04d7Xl5EKVmbMUO",
+      "props": {
+        "h": 208.29279612627374
+      }
+    }
+  ],
+  "removed": []
+}

@@ -2,14 +2,23 @@
 /**
  * Build per-snapshot diffs for one room.
  *
- * Reads <data>/<roomId>/snapshots/*.json in chronological order (filenames are
- * ISO timestamps with ':' → '-', so lex order = chronological). Writes one
- * corresponding file to <data>/<roomId>/diffs/ per snapshot. The first diff is
- * a base (prev: null, every record in documentsAdded); each subsequent diff
- * carries only the delta from its predecessor.
+ * Reads <data>/<roomId>/snapshots/*.json (id-keyed clean snapshots) in
+ * chronological order (filenames are ISO timestamps with ':' → '-', so lex
+ * order = chronological). Writes one corresponding file to
+ * <data>/<roomId>/diffs/ per snapshot.
  *
- * Change detection uses lastChangedClock — per the bucket docs this is a
- * truthful per-record change signal, so no deep-equal is required.
+ * Output shape:
+ *   {
+ *     "added":   [ { "id": "<id>", ...full new record... } ],
+ *     "updated": [ { "id": "<id>", ...deep-merge partial... } ],
+ *     "removed": [ "<id>", ... ]
+ *   }
+ *
+ * The `updated` partial contains only the fields that changed (plus `id`).
+ * Deep-merging a partial into the previous snapshot's record yields the new
+ * record. Arrays are treated as atomic — any change emits the full new array.
+ *
+ * First diff: every record goes in `added`, `updated` and `removed` empty.
  *
  * Usage:
  *   tsx bin/build-diffs.ts --room=<roomId> [--data=<path>]
@@ -19,32 +28,14 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
 
-interface RawDocument {
-	state: { id: string; [k: string]: unknown }
-	lastChangedClock: number
-}
-
-interface Snapshot {
-	clock: number
-	documentClock: number
-	tombstones: Record<string, number>
-	tombstoneHistoryStartsAtClock: number
-	schema: unknown
-	documents: RawDocument[]
-}
+type Json = null | boolean | number | string | Json[] | { [k: string]: Json }
+type Record_ = { [k: string]: Json }
+type Snapshot = { [id: string]: Record_ }
 
 interface Diff {
-	ts: string
-	prev: string | null
-	clock: number
-	documentClock: number
-	tombstoneHistoryStartsAtClock: number
-	schema: unknown
-	documentsAdded: RawDocument[]
-	documentsModified: RawDocument[]
-	documentsRemoved: string[]
-	tombstonesAdded: Record<string, number>
-	tombstonesRemoved: string[]
+	added: Record_[]
+	updated: Record_[]
+	removed: string[]
 }
 
 function parseArgs() {
@@ -72,6 +63,63 @@ function prettyBytes(n: number): string {
 	return `${(n / 1024 ** 3).toFixed(2)} GB`
 }
 
+function isPlainObject(v: Json): v is Record_ {
+	return typeof v === 'object' && v !== null && !Array.isArray(v)
+}
+
+function deepEqual(a: Json, b: Json): boolean {
+	if (a === b) return true
+	if (typeof a !== typeof b) return false
+	if (a === null || b === null) return false
+	if (Array.isArray(a)) {
+		if (!Array.isArray(b) || a.length !== b.length) return false
+		for (let i = 0; i < a.length; i++) if (!deepEqual(a[i], b[i])) return false
+		return true
+	}
+	if (isPlainObject(a) && isPlainObject(b)) {
+		const ak = Object.keys(a)
+		const bk = Object.keys(b)
+		if (ak.length !== bk.length) return false
+		for (const k of ak) if (!(k in b) || !deepEqual(a[k], b[k])) return false
+		return true
+	}
+	return false
+}
+
+/**
+ * Smallest partial object such that deep-merging it into `prev` yields `curr`.
+ * Returns null if there are no changes. Arrays are atomic (replaced wholesale).
+ * If `curr` has removed a key present in `prev`, falls back to including the
+ * full current subtree at that level (key-removal isn't expressible via
+ * deep-merge without a sentinel — accepting this rare case in v1).
+ */
+function partialDiff(prev: Record_, curr: Record_): Record_ | null {
+	for (const k of Object.keys(prev)) {
+		if (!(k in curr)) return { ...curr }
+	}
+	const out: Record_ = {}
+	let changed = false
+	for (const k of Object.keys(curr)) {
+		if (!(k in prev)) {
+			out[k] = curr[k]
+			changed = true
+			continue
+		}
+		if (deepEqual(prev[k], curr[k])) continue
+		if (isPlainObject(prev[k]) && isPlainObject(curr[k])) {
+			const sub = partialDiff(prev[k] as Record_, curr[k] as Record_)
+			if (sub !== null) {
+				out[k] = sub
+				changed = true
+			}
+		} else {
+			out[k] = curr[k]
+			changed = true
+		}
+	}
+	return changed ? out : null
+}
+
 function main() {
 	const args = parseArgs()
 	const snapshotsDir = join(args.data, args.room, 'snapshots')
@@ -86,71 +134,36 @@ function main() {
 		process.exit(1)
 	}
 
-	// Only retain a cheap shape for the previous snapshot: id → lastChangedClock
-	// (we don't need the full state in memory to detect changes) plus tombstones.
-	let prev: {
-		ts: string
-		docClocks: Map<string, number>
-		tombstones: Record<string, number>
-	} | null = null
-
+	let prev: Snapshot = {}
 	let totalBytes = 0
 	const t0 = Date.now()
 
 	for (let i = 0; i < files.length; i++) {
 		const file = files[i]
-		const ts = file.slice(0, -'.json'.length)
-		const snap: Snapshot = JSON.parse(readFileSync(join(snapshotsDir, file), 'utf8'))
+		const curr: Snapshot = JSON.parse(readFileSync(join(snapshotsDir, file), 'utf8'))
 
-		const currDocs = new Map<string, RawDocument>()
-		for (const d of snap.documents) currDocs.set(d.state.id, d)
+		const added: Diff['added'] = []
+		const updated: Diff['updated'] = []
+		const removed: Diff['removed'] = []
 
-		let documentsAdded: RawDocument[] = []
-		const documentsModified: RawDocument[] = []
-		const documentsRemoved: string[] = []
-		let tombstonesAdded: Record<string, number> = {}
-		const tombstonesRemoved: string[] = []
-
-		if (!prev) {
-			documentsAdded = [...currDocs.values()]
-			tombstonesAdded = { ...snap.tombstones }
-		} else {
-			for (const [id, d] of currDocs) {
-				const prevClock = prev.docClocks.get(id)
-				if (prevClock === undefined) documentsAdded.push(d)
-				else if (prevClock !== d.lastChangedClock) documentsModified.push(d)
-			}
-			for (const id of prev.docClocks.keys()) {
-				if (!currDocs.has(id)) documentsRemoved.push(id)
-			}
-			for (const id in snap.tombstones) {
-				if (!(id in prev.tombstones)) tombstonesAdded[id] = snap.tombstones[id]
-			}
-			for (const id in prev.tombstones) {
-				if (!(id in snap.tombstones)) tombstonesRemoved.push(id)
+		for (const id of Object.keys(curr)) {
+			if (!(id in prev)) {
+				added.push(curr[id])
+			} else {
+				const delta = partialDiff(prev[id], curr[id])
+				if (delta !== null) updated.push({ id, ...delta })
 			}
 		}
-
-		const diff: Diff = {
-			ts,
-			prev: prev?.ts ?? null,
-			clock: snap.clock,
-			documentClock: snap.documentClock,
-			tombstoneHistoryStartsAtClock: snap.tombstoneHistoryStartsAtClock,
-			schema: snap.schema,
-			documentsAdded,
-			documentsModified,
-			documentsRemoved,
-			tombstonesAdded,
-			tombstonesRemoved,
+		for (const id of Object.keys(prev)) {
+			if (!(id in curr)) removed.push(id)
 		}
-		const body = JSON.stringify(diff)
+
+		const diff: Diff = { added, updated, removed }
+		const body = JSON.stringify(diff, null, 2)
 		writeFileSync(join(diffsDir, file), body)
 		totalBytes += body.length
 
-		const nextClocks = new Map<string, number>()
-		for (const d of snap.documents) nextClocks.set(d.state.id, d.lastChangedClock)
-		prev = { ts, docClocks: nextClocks, tombstones: snap.tombstones }
+		prev = curr
 
 		if ((i + 1) % 100 === 0 || i === files.length - 1) {
 			const elapsed = ((Date.now() - t0) / 1000).toFixed(1)

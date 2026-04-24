@@ -1,0 +1,43 @@
+{
+  "added": [
+    {
+      "id": "asset:423320487",
+      "type": "image",
+      "typeName": "asset",
+      "props": {
+        "name": "tldraw_lockup_black.svg",
+        "src": "",
+        "w": 4081,
+        "h": 1000,
+        "fileSize": 5602,
+        "mimeType": "image/svg+xml",
+        "isAnimated": false
+      }
+    },
+    {
+      "x": -1130.1356510458459,
+      "y": 3276.5353971722916,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:-2-33P7h6FyThXmkIJKyo",
+      "type": "image",
+      "props": {
+        "w": 4081,
+        "h": 1000,
+        "assetId": "asset:423320487",
+        "playing": true,
+        "url": "",
+        "crop": null,
+        "flipX": false,
+        "flipY": false,
+        "altText": ""
+      },
+      "parentId": "page:page",
+      "index": "b2xajR4DV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

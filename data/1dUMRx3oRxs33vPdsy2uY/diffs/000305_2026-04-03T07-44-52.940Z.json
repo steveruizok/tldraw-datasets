@@ -1,0 +1,98 @@
+{
+  "added": [
+    {
+      "x": 1834.4024654620525,
+      "y": 4870.131474096845,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:Wk8Y0yiZpz8AE74RcmWqH",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          },
+          {
+            "type": "straight",
+            "path": "AAAAAAAAAAAAAAA/j0bSxwAA"
+          }
+        ],
+        "color": "black",
+        "fill": "solid",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b0Ptq3vMV",
+      "typeName": "shape"
+    },
+    {
+      "x": 1835.2987729060403,
+      "y": 4872.125840844906,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:eVJdoiquTNdwKtjvA4wul",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          },
+          {
+            "type": "straight",
+            "path": "AAAAAAAAAAAAAAA/OEfmRQAA"
+          }
+        ],
+        "color": "black",
+        "fill": "solid",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b0QYny3dV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:A0wqIWQtFhBUurDhDbYxQ",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          },
+          {
+            "type": "straight",
+            "path": "AAAAAAAAAAAAAAAA88sAAAA8"
+          }
+        ],
+        "isComplete": true
+      }
+    },
+    {
+      "id": "shape:4-xSEDxldbaKBIfLtd0e2",
+      "x": 1881.0827598035469,
+      "y": 4851.805551362074
+    }
+  ],
+  "removed": [
+    "shape:2L56cHTki2IPEeEKFd1bY"
+  ]
+}

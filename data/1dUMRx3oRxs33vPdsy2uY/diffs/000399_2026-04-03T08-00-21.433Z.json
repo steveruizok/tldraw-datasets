@@ -1,0 +1,32 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:soHiZXIz7oMBJJn4pzI6v",
+      "props": {
+        "w": 74.68013887746612,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Page 312"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:yCiK7dZ_goTHo1wUboPYY",
+      "y": 3333.709956897958
+    }
+  ],
+  "removed": []
+}

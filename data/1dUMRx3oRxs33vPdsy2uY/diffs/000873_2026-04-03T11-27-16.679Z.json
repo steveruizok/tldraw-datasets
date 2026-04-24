@@ -1,0 +1,47 @@
+{
+  "added": [
+    {
+      "x": 1120.3121245007749,
+      "y": 2656.756369183026,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:QxO7zgxy6Tl-gE7TPFIQA",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 72.546875,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Books"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b2XvtzZkd",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

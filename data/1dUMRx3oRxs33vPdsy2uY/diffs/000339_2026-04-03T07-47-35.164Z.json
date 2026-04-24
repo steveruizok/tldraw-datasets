@@ -1,0 +1,76 @@
+{
+  "added": [
+    {
+      "x": 4418.816652294332,
+      "y": 3985.2260146715716,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:AOUYBfoyEvsTmonXZvcmz",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 153.6640625,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Annotations"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b0YMPHzPl",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:j1B-pyZ6jC6sl66jfmGgx",
+      "props": {
+        "w": 60.0234375,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Book"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:24q6qPWTvFEcRm6yksC7e",
+      "props": {
+        "h": 211.66348300040227
+      }
+    }
+  ],
+  "removed": []
+}

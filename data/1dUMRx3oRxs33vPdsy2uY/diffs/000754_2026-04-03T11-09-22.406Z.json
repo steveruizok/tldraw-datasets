@@ -1,0 +1,57 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:kzvKjM94n9ASI6Nlj7xX2",
+      "y": 2009.2997835780855
+    },
+    {
+      "id": "shape:ZBn2krQr9BTRR0i4EcJdF",
+      "y": 2016.3219684039125
+    },
+    {
+      "id": "shape:evTBSYklx0B3mEe5zwyDC",
+      "y": 1909.3465306028768
+    },
+    {
+      "id": "shape:5ET2adFeYeDcI1iuc8DYX",
+      "y": 1958.036426090953
+    },
+    {
+      "id": "shape:K-XPVTly_Fb8wbMQk7DkU",
+      "y": 2006.8999874385106
+    },
+    {
+      "id": "shape:QS4aElEdHZmf1-incBECR",
+      "y": 1914.6332355013344
+    },
+    {
+      "id": "shape:JE6W2aQVn9akhDLICvhK1",
+      "y": 1963.252403074195
+    },
+    {
+      "id": "shape:XzZD-cCMN2uXffqQx6afw",
+      "y": 2013.3735694625882,
+      "props": {
+        "w": 56.0625,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Font"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

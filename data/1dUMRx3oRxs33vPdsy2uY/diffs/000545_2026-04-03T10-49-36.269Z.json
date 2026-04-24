@@ -1,0 +1,110 @@
+{
+  "added": [
+    {
+      "x": 4961.824818191572,
+      "y": 2540.0172710311394,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:FNHcrRjNMcIJP7ID-aVTb",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          },
+          {
+            "type": "straight",
+            "path": "AAAAAAAAAAAAAAAAAAAJUAA8"
+          }
+        ],
+        "color": "black",
+        "fill": "none",
+        "dash": "draw",
+        "size": "s",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b1LExRt3V",
+      "typeName": "shape"
+    },
+    {
+      "x": 4948.600592014722,
+      "y": 2556.4177819341103,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:0tV5YVUHBQ78kq_Ct7ENc",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          },
+          {
+            "type": "straight",
+            "path": "AAAAAAAAAAAAAAAAs04AAAA8"
+          }
+        ],
+        "color": "black",
+        "fill": "none",
+        "dash": "draw",
+        "size": "s",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b1MtnhcvV",
+      "typeName": "shape"
+    },
+    {
+      "x": 4952.501834319534,
+      "y": 2567.143624893518,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:0s6Cy6KheaXrwA3yVsm62",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          },
+          {
+            "type": "straight",
+            "path": "AAAAAAAAAAAAAAAA5EzkzAA8"
+          }
+        ],
+        "color": "black",
+        "fill": "none",
+        "dash": "draw",
+        "size": "s",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b1NS1yWRV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": [
+    "shape:7mz01HA5CNeAixbV7d2mK"
+  ]
+}

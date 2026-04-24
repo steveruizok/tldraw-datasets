@@ -1,0 +1,82 @@
+{
+  "added": [
+    {
+      "x": 5320.3323880191265,
+      "y": 2555.099058434096,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:77HnCTzgnu1KBQdKGVj5s",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AAAfqQAA"
+          }
+        ],
+        "color": "black",
+        "fill": "none",
+        "dash": "draw",
+        "size": "s",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b1QEJPIOV",
+      "typeName": "shape"
+    },
+    {
+      "x": 5326.507866099604,
+      "y": 2538.4799087417255,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:OPk1LXwPB2ON1V3E2DB53",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AADDrQAAri9mrgAACjMAAAAAzTQAAAAAFDYAAAAApDQAAAAAzTAAAAAAHzEAAAAAuDJmKgAAezCuLwAAHylxMQAAHyVSNAAAHyF7NAAAAAB7OAAAAACkOgAAAABmOgAAAACkOgAAAADDPAAAe6xmPQAASLUAPQAAXLcfPgAAFLbNPAAA9rgzPgAAPbqkPwAAuLg9PQAAH7VxOwAAH7UfPAAAXLdmPAAAKbTDOwAApLRxPAAAw7GFOwAAAAB7OgAAAABxOQAAAACkOAAAAAAUOgAAAACuMwAAezQAOAAArjPDLQAAezQKLwAAhTe4MgAAeywAAAAAwy0AAAAA"
+          }
+        ],
+        "color": "black",
+        "fill": "none",
+        "dash": "draw",
+        "size": "s",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b1PydUdIl",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:eLP5QHQ72a-Df07Qzj-7j",
+      "y": 2558.64805957929,
+      "props": {
+        "points": {
+          "a2BzHmSl": {
+            "x": 233.2177817511549,
+            "y": -6.006306563222097e-14
+          }
+        }
+      }
+    }
+  ],
+  "removed": [
+    "shape:wbf-cYe9yN_r9nG7kKA0g",
+    "shape:dv8pIaGxwKGd06Pli-wZB"
+  ]
+}

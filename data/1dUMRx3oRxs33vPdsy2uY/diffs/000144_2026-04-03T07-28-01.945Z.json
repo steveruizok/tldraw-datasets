@@ -1,0 +1,36 @@
+{
+  "added": [
+    {
+      "x": 4414.809833438504,
+      "y": 1873.4071738328619,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:kxX0VR2mwTaur5kiPdr3B",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": false,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "afJklYaV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

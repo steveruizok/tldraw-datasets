@@ -1,0 +1,18 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:awWxKmLaMz4seHWXOKpW7",
+      "props": {
+        "dash": "draw"
+      }
+    },
+    {
+      "id": "shape:SdKxKYdsgrpBGqqitVJey",
+      "props": {
+        "dash": "draw"
+      }
+    }
+  ],
+  "removed": []
+}

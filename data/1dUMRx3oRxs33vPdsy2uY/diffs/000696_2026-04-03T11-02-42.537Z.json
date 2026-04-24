@@ -1,0 +1,89 @@
+{
+  "added": [
+    {
+      "x": 0,
+      "y": 42.02702861521766,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:1QY8ZeoCKekFRq0vWXLIm",
+      "type": "geo",
+      "props": {
+        "w": 26.020420592170467,
+        "h": 26.020420592170467,
+        "geo": "ellipse",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:LrOMMRNypHZihjnfO3Lj4",
+      "index": "a3LyhlDV",
+      "typeName": "shape"
+    },
+    {
+      "x": 15.51020824551017,
+      "y": 42.92861770372747,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:kS9RsMrKlhmXKOU8rIMy3",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          },
+          {
+            "type": "straight",
+            "path": "AAAAAAAAAAAAAAAAAACmUwA8"
+          }
+        ],
+        "color": "black",
+        "fill": "fill",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": -0.701591300571644
+      },
+      "parentId": "shape:LrOMMRNypHZihjnfO3Lj4",
+      "index": "a1isZDuG",
+      "typeName": "shape"
+    },
+    {
+      "x": 744.2630197576929,
+      "y": 2566.4899333091544,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:LrOMMRNypHZihjnfO3Lj4",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "b2CCsFfdV",
+      "props": {},
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

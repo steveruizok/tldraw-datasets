@@ -1,0 +1,27 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:JboIlqaG8P-DI96e28v2B",
+      "x": 5278.903545344468
+    },
+    {
+      "id": "shape:SDT6GYFTIokReWsOqPmh6",
+      "props": {
+        "points": {
+          "a2BzHmSl": {
+            "x": 341.94048826127,
+            "y": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "shape:Tbsa2n6qnGHJCKStFwtls",
+      "props": {
+        "h": 319.7690129873317
+      }
+    }
+  ],
+  "removed": []
+}

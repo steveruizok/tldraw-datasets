@@ -1,0 +1,33 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:JttGKYHhLqh2q0FRzzpfN",
+      "props": {
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Show quick menu"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:SodhqGoFlDR93kLQsKMvz",
+      "props": {
+        "h": 32.6526261710693
+      }
+    }
+  ],
+  "removed": []
+}

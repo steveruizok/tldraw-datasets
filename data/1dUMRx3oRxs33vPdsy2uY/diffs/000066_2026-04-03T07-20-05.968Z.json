@@ -1,0 +1,30 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:fJBhGEsjYzhz7Qa1ujT2G",
+      "x": 3507.206814104545,
+      "y": 1836.88579031521,
+      "props": {
+        "w": 88.1484375,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Weight"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

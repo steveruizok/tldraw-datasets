@@ -1,0 +1,19 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:jBM2ZkKaCY--zS-Ki1IbZ",
+      "x": 2467.621142591014,
+      "props": {
+        "w": 562.6319216971091
+      }
+    },
+    {
+      "id": "shape:6T68Cu27OWbKc1y_XZ_M6",
+      "props": {
+        "w": 560.9554887563712
+      }
+    }
+  ],
+  "removed": []
+}

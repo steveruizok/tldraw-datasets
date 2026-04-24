@@ -1,0 +1,71 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:gYWZgZHr6p8sWJn8JKofL",
+      "props": {
+        "richText": {
+          "content": [
+            {
+              "type": "bulletList",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "dir": "auto"
+                  },
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "dir": "auto"
+                      },
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "Contents"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "bulletList",
+                      "attrs": {
+                        "dir": "auto"
+                      },
+                      "content": [
+                        {
+                          "type": "listItem",
+                          "attrs": {
+                            "dir": "auto"
+                          },
+                          "content": [
+                            {
+                              "type": "paragraph",
+                              "attrs": {
+                                "dir": "auto"
+                              },
+                              "content": [
+                                {
+                                  "type": "text",
+                                  "text": "TOC"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

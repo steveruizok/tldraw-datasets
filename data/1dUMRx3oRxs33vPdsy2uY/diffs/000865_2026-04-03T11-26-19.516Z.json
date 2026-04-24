@@ -1,0 +1,27 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:xSJzFaQXrdtAyGvN3BdAu",
+      "props": {
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Author of book, "
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

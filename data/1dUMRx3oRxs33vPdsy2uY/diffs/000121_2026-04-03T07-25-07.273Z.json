@@ -1,0 +1,31 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:LGLkma_2CPIU7-DL-SVnQ",
+      "props": {
+        "w": 58.8203125,
+        "richText": {
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Back"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

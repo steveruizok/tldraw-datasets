@@ -1,0 +1,79 @@
+{
+  "added": [
+    {
+      "x": 874.3177053579082,
+      "y": 2024.8919158846388,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:VteVQw-r_YhC8gvRFzEpc",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/rqcAAAAAricAAAAAzTQAAAAAZjYAAAAAPTYAAAAApDgAAAAAmjsAAAAA7DUAAAAAZjYAAAAAcTUAAAAAPTYAAAAAZjYAAAAApDQAAAAACjMAAAAAHzEAAAAAZi4AAAAAwy0AAAAAHy0AAAAAHymuJwAAHyF7LAAAAAB7LAAAAAAfLQAAAAB7LAAAAAApMAAAH6kpMAAAH6kfLQAAAACuLwAAAADDMQAAH6nDMQAAw60pMAAAH6kpMAAAH6V7MAAAH6l7MAAAZqrDMQAAZqrDMQAAH6HDMQAAH6GuMwAAAACuMwAAAABmMgAAH6kUMgAAH6kUMgAAH6HDMQAAAAB7MAAAAAB7MAAAAAApMAAAH6EfLQAAAAAfLQAAAAAfLQAA"
+          }
+        ],
+        "color": "black",
+        "fill": "none",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b1kJv00kV",
+      "typeName": "shape"
+    },
+    {
+      "x": 858.0214405942793,
+      "y": 2042.0699618877902,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:huZFMKHHrWoM-rlSXDrr9",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AACupwAAAAAKLwAAAAAKMwAAAAAfNQAAAABcNwAAAACuNwAAAACkOAAAAAC4OAAAAAAAOAAAAADXNwAAAACPNgAAAAAANAAAAACuMwAAAAAANAAAAAAfMQAAAAAKLwAAAABmKgAAAAAfLQAAAAB7LAAAAAB7LAAAAAB7LAAAridmKgAAeywAAAAAeywAAAAAeywAAAAAKTAAAAAAwzEAAAAASDUAAAAAZjYAAAAA9jQAAAAAZjYAAAAArjeuqwAAhTeuqwAArjcAAAAArjcAAAAAezoAAAAAKTQAAAAAKTQAAAAAPTgAAAAACi8AAAAAri8AAAAAwy0AAAAAHy0AAAAA"
+          }
+        ],
+        "color": "black",
+        "fill": "none",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b1lc59ftV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:-MLr-fDUcpdw3O_v72wg0",
+      "props": {
+        "size": "m",
+        "points": {
+          "a2s46dqV": {
+            "x": 16.920656126836093,
+            "y": -18.177153927433665
+          }
+        }
+      }
+    }
+  ],
+  "removed": []
+}

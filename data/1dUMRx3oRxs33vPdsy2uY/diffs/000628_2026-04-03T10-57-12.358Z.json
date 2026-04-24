@@ -1,0 +1,34 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:62V85cwe0XHbQnjLKNecp",
+      "props": {
+        "w": 300.453125,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "– Add more dictionaries"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:oVPqNFdYz2swNIYtaiFwQ",
+      "props": {
+        "w": 327.3068803618762
+      }
+    }
+  ],
+  "removed": []
+}

@@ -1,0 +1,102 @@
+{
+  "added": [
+    {
+      "x": 5326.775672500281,
+      "y": 4547.200902152273,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:KkW8GkObTZwIm8U1sliVP",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/ZqoAAAAArqtmKgAAAABmLgAAAABINQAApLQ9OgAAhbc9OgAAFLjsOQAAKbpSOgAAe73DPQAAj74fPwAA7LtcOwAAXLuuOQAAAL97PgAAFL0KPQAACrczNwAAhbdmOAAAH7WPNgAACrO4MgAArquuLwAAAAAKMwAAAAAKLwAAAAApMAAAAADNNAAAAAB7NAAAAADNNAAAzbSuNwAAe7AKMwAAzbDNMAAAH6EpMAAArquuLwAAe6wpMAAAAACuLwAAAAApMAAAAAAKLwAAAAAKLwAAAAAKLwAA"
+          }
+        ],
+        "color": "black",
+        "fill": "none",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b0fw5Ugsh",
+      "typeName": "shape"
+    },
+    {
+      "x": 5313.716865775397,
+      "y": 4551.958279979675,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:DagiPPZtj9hhiUgUP6ZIy",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/HzEAAAAAZjhmMgAAMznsNQAAwz4fPAAArjnNOAAAHz4zPQAA4TgUOAAArjkpOAAAezpSOAAAFDr2OAAAKTiuNwAAhTfsNQAAPTjsNQAAMzcKNwAAmjWPNgAAjzZINQAAcTVSNAAArjNcMwAAzTQKMwAACjPNMAAAezB7MAAAKTCuKwAAeyx7LAAAriuuLwAAri8pMAAAKTCuKwAAri8AAAAAKTCuKwAAZi6uKwAAZipmKgAA"
+          }
+        ],
+        "color": "black",
+        "fill": "none",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b0euKHXLG",
+      "typeName": "shape"
+    },
+    {
+      "x": 5296.899909788793,
+      "y": 4531.294442921273,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:dDV9cj2CeH4HE04974rO5",
+      "type": "geo",
+      "props": {
+        "w": 46.04228117857065,
+        "h": 46.04228117857065,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "aKzrFPaUWsV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

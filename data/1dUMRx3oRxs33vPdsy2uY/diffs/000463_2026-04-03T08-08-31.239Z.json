@@ -1,0 +1,44 @@
+{
+  "added": [
+    {
+      "id": "asset:519931773",
+      "type": "image",
+      "typeName": "asset",
+      "props": {
+        "name": "tldrawFile",
+        "src": "",
+        "w": 271,
+        "h": 194,
+        "fileSize": 28094,
+        "mimeType": "image/png",
+        "isAnimated": false,
+        "pixelRatio": 2
+      }
+    },
+    {
+      "x": 3970.7013659308614,
+      "y": 1771.8773935256481,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:6sOKciMme0JKSq8-o_89T",
+      "type": "image",
+      "props": {
+        "w": 271,
+        "h": 194,
+        "assetId": "asset:519931773",
+        "playing": true,
+        "url": "",
+        "crop": null,
+        "flipX": false,
+        "flipY": false,
+        "altText": ""
+      },
+      "parentId": "page:page",
+      "index": "b0z3HKtdV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

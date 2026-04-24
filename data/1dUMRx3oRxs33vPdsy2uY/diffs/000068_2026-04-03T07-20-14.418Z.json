@@ -1,0 +1,29 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:C3yN4n3Pp-YSiuqSM-NCP",
+      "x": 3730.8204648771484,
+      "props": {
+        "w": 90.8125,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Margin"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

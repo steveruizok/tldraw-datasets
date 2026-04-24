@@ -1,0 +1,39 @@
+{
+  "added": [
+    {
+      "x": 874.2566825264246,
+      "y": 1878.5430006699962,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:GWIAjn-xeFh8N1IdmLgvf",
+      "type": "line",
+      "props": {
+        "dash": "draw",
+        "size": "m",
+        "color": "black",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 0
+          },
+          "a2gDoZjV": {
+            "id": "a2gDoZjV",
+            "index": "a2gDoZjV",
+            "x": 0.1,
+            "y": 0.1
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "b1msRvuzl",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

@@ -1,0 +1,21 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:5r3xfTdcr0hsS0poVK2IW",
+      "opacity": 0.25
+    },
+    {
+      "id": "shape:4rDCm3-cVQUgqgAXY7uLX",
+      "x": -439.8777271991546,
+      "props": {
+        "points": {
+          "a2DuoNbV": {
+            "x": 39.38100902318801
+          }
+        }
+      }
+    }
+  ],
+  "removed": []
+}

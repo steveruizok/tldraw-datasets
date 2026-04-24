@@ -1,0 +1,99 @@
+{
+  "added": [
+    {
+      "x": 3592.9931816500753,
+      "y": 2726.031951682813,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:zAibaT9qtVHVLj8Dmg2rn",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/ZjIAAAAAhTcpMAAAFDwUOAAAHz4UOgAAwz4zPAAA7D0KOwAACj4UOgAAwz9xPQAAKT2FOwAAzTjNNAAAMzcKNwAAUjTNNAAAZjJ7LAAA"
+          }
+        ],
+        "color": "black",
+        "fill": "solid",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b07oDyOyV",
+      "typeName": "shape"
+    },
+    {
+      "x": 3596.0145986838643,
+      "y": 2736.11168495885,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:MQy0HPo0KFNs0CfZ9GDtF",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AAC4uAAAAABxtQAAAAAKtwAAKTSuuQAAKTgpugAAezgzuQAAzT1xvwAAXDvNuAAAPTyauQAAwzl7ugAAMzvXuQAAcTnstQAAhTcztwAAXDdItQAApDQfsQAAUjTNsAAAri/2tAAACi/NtAAACjOurwAAZjK4sgAAZi5msgAAri+urwAAri8psAAAricKswAAHyFcswAAZi4psAAAri+urwAAHyEAtAAAHyFcswAAAAAAtAAAAACuswAA"
+          }
+        ],
+        "color": "black",
+        "fill": "solid",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b08LecTeV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:UjtD-4WmiJTDhRHSXWr6L",
+      "x": 2496.336012960306
+    },
+    {
+      "id": "shape:9hbdiKesEyMygEgs4HbNu",
+      "x": 2533.531325460306
+    },
+    {
+      "id": "shape:n-7od42hhdytDemyaHPbc",
+      "x": 2511.495108296177
+    },
+    {
+      "id": "shape:KbWLS0lJFbx_Z6qSILm2V",
+      "x": 2730.131250735151
+    },
+    {
+      "id": "shape:Q5WquKBJ3ZWjy4BTTuNwR",
+      "x": 2525.412227236521
+    },
+    {
+      "id": "shape:KTU03N_9rnm_k0QYomn2L",
+      "x": 2536.0430873702026
+    },
+    {
+      "id": "shape:SEWyPYvzqPEimy5OH9ZF1",
+      "x": 2563.05321003833
+    },
+    {
+      "id": "shape:SVBs9sHGCk85nZJ4HFvwb",
+      "x": 2494.005027619989
+    }
+  ],
+  "removed": []
+}

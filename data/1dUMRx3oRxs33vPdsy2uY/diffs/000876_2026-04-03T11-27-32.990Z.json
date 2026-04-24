@@ -1,0 +1,107 @@
+{
+  "added": [
+    {
+      "x": 1253.1245295972262,
+      "y": 2726.6662771945066,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:zF-tBnRlaMhytd2IXgBfo",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AADDLQAAezAUNgAAADQ9NgAAPTZmNgAAezhmOAAAwzUKNwAACi8fNQAAezB7NAAAXDMUNgAArjM9NgAAwzXNNAAAADQpNAAAzTCaNQAAzTA9NgAAUjRmNgAAUjSPNgAAHylSNAAAri8ANAAAri+uMwAACi+uMwAAuDKuJwAAmjXDrQAAUjgpsAAAZjYptAAAuDaPtgAAjzi4tgAAZjYptAAAPTYptAAAPTYptAAAZjYptAAAezh7tAAAmjXNtAAAHzVItQAA7DXNtAAAPTY9tgAAPTiPtgAA4TbhtgAAMzfhtgAA4TbhtgAAzTS4tgAAZjaktAAAPTaktAAAUjQAtAAAKTR7sAAAezB7sAAAKTCurwAACjMfpQAACi+urwAA"
+          }
+        ],
+        "color": "black",
+        "fill": "fill",
+        "dash": "draw",
+        "size": "s",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b2kSQi3hV",
+      "typeName": "shape"
+    },
+    {
+      "x": 1314.0331889280203,
+      "y": 2711.636768645142,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:kj1V3IPNydAnWxtkpB_5d",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 115.6796875,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "All books"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b2Xyjzyp9V",
+      "typeName": "shape"
+    },
+    {
+      "x": 1446.8455940244717,
+      "y": 2726.6662771945066,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:y-s5Gq2Qddv6BMt5S8CZh",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AADDLQAAezAUNgAAADQ9NgAAPTZmNgAAezhmOAAAwzUKNwAACi8fNQAAezB7NAAAXDMUNgAArjM9NgAAwzXNNAAAADQpNAAAzTCaNQAAzTA9NgAAUjRmNgAAUjSPNgAAHylSNAAAri8ANAAAri+uMwAACi+uMwAAuDKuJwAAmjXDrQAAUjgpsAAAZjYptAAAuDaPtgAAjzi4tgAAZjYptAAAPTYptAAAPTYptAAAZjYptAAAezh7tAAAmjXNtAAAHzVItQAA7DXNtAAAPTY9tgAAPTiPtgAA4TbhtgAAMzfhtgAA4TbhtgAAzTS4tgAAZjaktAAAPTaktAAAUjQAtAAAKTR7sAAAezB7sAAAKTCurwAACjMfpQAACi+urwAA"
+          }
+        ],
+        "color": "black",
+        "fill": "fill",
+        "dash": "draw",
+        "size": "s",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b2lQGsuvV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

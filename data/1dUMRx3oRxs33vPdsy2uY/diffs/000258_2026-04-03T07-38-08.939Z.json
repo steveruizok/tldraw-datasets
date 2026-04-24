@@ -1,0 +1,31 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:SWFi8y-oETUwFQCr8hUUs",
+      "props": {
+        "h": 61.6953125,
+        "richText": {
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "G"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

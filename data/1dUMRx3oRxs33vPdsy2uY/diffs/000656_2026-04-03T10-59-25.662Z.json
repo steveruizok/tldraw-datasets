@@ -1,0 +1,21 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:99yfQ0SM8D9pKxyHxd3JR",
+      "opacity": 0.25,
+      "props": {
+        "fill": "semi"
+      }
+    },
+    {
+      "id": "shape:QCBsyi_LwfMlI6tZLi7C0",
+      "opacity": 0.25
+    },
+    {
+      "id": "shape:jgv0XjUtoTPlThSycGfMt",
+      "opacity": 0.25
+    }
+  ],
+  "removed": []
+}

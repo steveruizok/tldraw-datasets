@@ -1,0 +1,180 @@
+{
+  "added": [
+    {
+      "x": 4475.577074151042,
+      "y": 1864.7895898422405,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:vs1_OVJ9nqbg1N7MJt7Bq",
+      "type": "geo",
+      "props": {
+        "w": 21.636490457059153,
+        "h": 21.636490457059153,
+        "geo": "ellipse",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "auzdAA4TV",
+      "typeName": "shape"
+    },
+    {
+      "x": 4502.58719681917,
+      "y": 1894.0909069120564,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:nVmMuYTcr2iSXdifbgw82",
+      "type": "line",
+      "props": {
+        "dash": "draw",
+        "size": "m",
+        "color": "black",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": -3.451097811573163,
+            "y": -1.1577024546475059
+          },
+          "a2tJJ6iV": {
+            "id": "a2tJJ6iV",
+            "index": "a2tJJ6iV",
+            "x": -8.676165544145988,
+            "y": -8.898462023080128
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "avzbb0IIV",
+      "typeName": "shape"
+    },
+    {
+      "x": 4634.024912889635,
+      "y": 2726.686477610645,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:jdaO5iDQnwk4zb7OXZmzj",
+      "type": "geo",
+      "props": {
+        "w": 46.04228117857065,
+        "h": 46.04228117857065,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "aKztZyY9jV",
+      "typeName": "shape"
+    },
+    {
+      "x": 4645.913820915647,
+      "y": 2733.9088086343486,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:WVrB9puUV2VpU1rMmPEc4",
+      "type": "geo",
+      "props": {
+        "w": 21.636490457059153,
+        "h": 21.636490457059153,
+        "geo": "ellipse",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "auzpFMkD8",
+      "typeName": "shape"
+    },
+    {
+      "x": 4672.923943583774,
+      "y": 2763.2101257041645,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:N7v0-c86hgg2yMEoWbILo",
+      "type": "line",
+      "props": {
+        "dash": "draw",
+        "size": "m",
+        "color": "black",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": -3.451097811573163,
+            "y": -1.1577024546475059
+          },
+          "a2tJJ6iV": {
+            "id": "a2tJJ6iV",
+            "index": "a2tJJ6iV",
+            "x": -8.676165544145988,
+            "y": -8.898462023080128
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "avzta62xp",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

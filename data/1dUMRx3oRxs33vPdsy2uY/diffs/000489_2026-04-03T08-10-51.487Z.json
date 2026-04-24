@@ -1,0 +1,92 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:kfIFRUUwIhqg7R45EaL6s",
+      "y": 1855.3207827307328
+    },
+    {
+      "id": "shape:M8Bm6o2-JhcEpau3pn3pJ",
+      "y": 1855.3207827307328
+    },
+    {
+      "id": "shape:o_vTym8gvtZvqX1Sraw1C",
+      "y": 1863.6046243717738,
+      "props": {
+        "w": 16,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:MrmLnPqPH4drG1p82ojYh",
+      "y": 1863.6046243717738,
+      "props": {
+        "w": 17.8046875,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "6"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:EgCDaWYVHBHmD7m_Qsjl6",
+      "y": 1728.5885392680739
+    },
+    {
+      "id": "shape:XSbgA-82YM_58p_dmz9ws",
+      "y": 1728.5885392680739
+    },
+    {
+      "id": "shape:X1jrT5JdzEcv_CBtyh7zq",
+      "y": 1788.048440544947
+    },
+    {
+      "id": "shape:G1YTyUoAJtq4C3Em5KNep",
+      "y": 1788.048440544947
+    },
+    {
+      "id": "shape:cy7-o8il6VEi990T63uzo",
+      "y": 1734.9644208191528
+    },
+    {
+      "id": "shape:4zZIhnCNv_GjdB5QTcARV",
+      "y": 1734.9644208191528
+    },
+    {
+      "id": "shape:Fo25DYwkB80d7yK2mNhCh",
+      "y": 1796.3322821859879
+    },
+    {
+      "id": "shape:OQaD-AniK15mY9-Se_xKB",
+      "y": 1796.3322821859879
+    }
+  ],
+  "removed": []
+}

@@ -1,0 +1,49 @@
+{
+  "added": [
+    {
+      "x": 4721.457530522439,
+      "y": 1230.8155018648101,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:GFHkHwmb1PUWLLN5QzuEN",
+      "type": "geo",
+      "props": {
+        "w": 377.7614943789968,
+        "h": 506.56693465916777,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "aGzycELvu",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:m_MKxPo7mZNzgndEkitA8",
+      "props": {
+        "fill": "fill"
+      }
+    }
+  ],
+  "removed": []
+}

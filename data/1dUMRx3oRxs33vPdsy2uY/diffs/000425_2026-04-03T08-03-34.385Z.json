@@ -1,0 +1,109 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:GXTVvOtaGHfV5iUDAewwL",
+      "y": 1726.0584590348624
+    },
+    {
+      "id": "shape:Inpd6e140PosMcCqerqzr",
+      "y": 1792.389201322725
+    },
+    {
+      "id": "shape:fJBhGEsjYzhz7Qa1ujT2G",
+      "y": 1796.4672839577588
+    },
+    {
+      "id": "shape:awWxKmLaMz4seHWXOKpW7",
+      "y": 1786.0752192402138
+    },
+    {
+      "id": "shape:EgCDaWYVHBHmD7m_Qsjl6",
+      "y": 1722.3843072294928
+    },
+    {
+      "id": "shape:XSbgA-82YM_58p_dmz9ws",
+      "y": 1722.3843072294928
+    },
+    {
+      "id": "shape:X1jrT5JdzEcv_CBtyh7zq",
+      "y": 1781.844208506366
+    },
+    {
+      "id": "shape:G1YTyUoAJtq4C3Em5KNep",
+      "y": 1781.844208506366
+    },
+    {
+      "id": "shape:p2rvG7I3N36ve5orvNovc",
+      "y": 1787.833892376572
+    },
+    {
+      "id": "shape:SdKxKYdsgrpBGqqitVJey",
+      "y": 1786.0752192402138
+    },
+    {
+      "id": "shape:i8LicsnbMFj_J8WjInHLA",
+      "y": 1787.833892376572
+    },
+    {
+      "id": "shape:qAI-aA6o_DWFEPnkqozT9",
+      "y": 1790.031829150613
+    },
+    {
+      "id": "shape:yG6YlmA7nbEmeElgZsRia",
+      "y": 1791.7905022869713
+    },
+    {
+      "id": "shape:hFlagXo8OfHlzvv2X_K38",
+      "y": 1791.738599436412
+    },
+    {
+      "id": "shape:REJ9UKPbnorf0kDBL26ok",
+      "y": 1793.4972725727703
+    },
+    {
+      "id": "shape:LVVJVObv_GB2LK-NuTK9_",
+      "y": 1720.0212039883
+    },
+    {
+      "id": "shape:Bs0PbMJsvU6MrEFz4lmt3",
+      "y": 1726.997874499004
+    },
+    {
+      "id": "shape:cy7-o8il6VEi990T63uzo",
+      "y": 1728.7601887805718
+    },
+    {
+      "id": "shape:4zZIhnCNv_GjdB5QTcARV",
+      "y": 1728.7601887805718
+    },
+    {
+      "id": "shape:Fo25DYwkB80d7yK2mNhCh",
+      "y": 1790.1280501474068
+    },
+    {
+      "id": "shape:OQaD-AniK15mY9-Se_xKB",
+      "y": 1790.1280501474068
+    },
+    {
+      "id": "shape:z3Wu1WaA2o8BjNY7rZDUO",
+      "y": 1706.3477123235396,
+      "props": {
+        "h": 208.12092793860847
+      }
+    },
+    {
+      "id": "shape:LlYZOVr7TIAPE_gogAIpc",
+      "y": 1704.925015948256,
+      "props": {
+        "points": {
+          "a2hPpQSV": {
+            "x": 1.2878587085651816e-14,
+            "y": 209.5436243138919
+          }
+        }
+      }
+    }
+  ],
+  "removed": []
+}

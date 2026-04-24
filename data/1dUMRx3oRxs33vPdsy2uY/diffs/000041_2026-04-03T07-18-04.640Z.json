@@ -1,0 +1,49 @@
+{
+  "added": [
+    {
+      "id": "binding:2eEMaLT5ElCeyyOZbzNvp",
+      "type": "arrow",
+      "fromId": "shape:JttGKYHhLqh2q0FRzzpfN",
+      "toId": "shape:SodhqGoFlDR93kLQsKMvz",
+      "props": {
+        "isPrecise": true,
+        "isExact": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "snap": "center",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:SodhqGoFlDR93kLQsKMvz",
+      "props": {
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Show quick menu"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:JttGKYHhLqh2q0FRzzpfN",
+      "index": "aDzaCWIXV"
+    }
+  ],
+  "removed": []
+}

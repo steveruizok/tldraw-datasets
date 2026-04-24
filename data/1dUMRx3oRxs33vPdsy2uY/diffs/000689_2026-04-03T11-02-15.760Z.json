@@ -1,0 +1,44 @@
+{
+  "added": [
+    {
+      "x": 550.7783789122552,
+      "y": 2519.498292454121,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:giMMn5Yjyb6c7ECjEewp-",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "b29nMJu3t",
+      "props": {},
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:QklNtYkduCnPnavNQAON8",
+      "x": 755.1897642234165
+    },
+    {
+      "id": "shape:cuiL3Xk-yZ2YnVXq1Qb36",
+      "props": {
+        "w": 189.59799810653726
+      }
+    },
+    {
+      "id": "shape:ZKAJo8TjNnhzU8guo-DJl",
+      "x": 15.51020824551017,
+      "y": 25.118831503660658,
+      "parentId": "shape:giMMn5Yjyb6c7ECjEewp-",
+      "index": "a1"
+    },
+    {
+      "id": "shape:RPjhoOKnMtWtl0HDqNNKx",
+      "x": 0,
+      "y": 0,
+      "parentId": "shape:giMMn5Yjyb6c7ECjEewp-",
+      "index": "a2C6PHaV"
+    }
+  ],
+  "removed": []
+}

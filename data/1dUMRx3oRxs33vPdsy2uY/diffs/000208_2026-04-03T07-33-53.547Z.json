@@ -1,0 +1,180 @@
+{
+  "added": [
+    {
+      "x": 4004.1760005367296,
+      "y": 2358.040225647182,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:vEYK9tg6n8fOdZwkxAkMi",
+      "type": "line",
+      "props": {
+        "dash": "draw",
+        "size": "m",
+        "color": "black",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 0
+          },
+          "a2Rz4X7l": {
+            "id": "a2Rz4X7l",
+            "index": "a2Rz4X7l",
+            "x": 500.23165665572606,
+            "y": 2.7755575615628914e-17
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "b00f3zBPl",
+      "typeName": "shape"
+    },
+    {
+      "x": 4003.624844825606,
+      "y": 2379.858898153703,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:SNt7z_ttG_C8HXZHPQCY3",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 503.7109838471651,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": false,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "when he would walk his "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "dog"
+                },
+                {
+                  "type": "text",
+                  "text": " he noticed many things about the new city. Where"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "ayzIjlu5",
+      "typeName": "shape"
+    },
+    {
+      "x": 4004.1760005367296,
+      "y": 2470.1263327920906,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:eCdPLpVreZUqaD1ByDgEc",
+      "type": "line",
+      "props": {
+        "dash": "draw",
+        "size": "m",
+        "color": "black",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 0
+          },
+          "a2Rz4X7l": {
+            "id": "a2Rz4X7l",
+            "index": "a2Rz4X7l",
+            "x": 500.23165665572606,
+            "y": 2.7755575615628914e-17
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "b01heMkgV",
+      "typeName": "shape"
+    },
+    {
+      "x": 4003.624844825606,
+      "y": 2491.9450052986117,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:OUw_4PG_Hrkkfnlt8W-RN",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 503.7109838471651,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": false,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "when he would walk his "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "dog"
+                },
+                {
+                  "type": "text",
+                  "text": " he noticed many things about the new city. Where"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "ayzmTyuJ8",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

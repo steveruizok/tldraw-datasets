@@ -1,0 +1,49 @@
+{
+  "added": [
+    {
+      "id": "binding:ZMQOpGeA03myoHQTVqfmg",
+      "type": "arrow",
+      "fromId": "shape:jQU-e5d4HOApJj8hs6f-R",
+      "toId": "shape:zms1JF826g1X0N8FpoWY7",
+      "props": {
+        "isPrecise": true,
+        "isExact": false,
+        "normalizedAnchor": {
+          "x": 0.2184811037307613,
+          "y": 0.24968896991921202
+        },
+        "snap": "none",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:LrOMMRNypHZihjnfO3Lj4",
+      "x": 670.6562110501965
+    },
+    {
+      "id": "shape:kS9RsMrKlhmXKOU8rIMy3",
+      "opacity": 0.25
+    },
+    {
+      "id": "shape:1QY8ZeoCKekFRq0vWXLIm",
+      "opacity": 0.25
+    },
+    {
+      "id": "shape:jQU-e5d4HOApJj8hs6f-R",
+      "x": 689.4456320309246,
+      "y": 2647.4387768752404,
+      "props": {
+        "end": {
+          "x": 86.89063891658373,
+          "y": 18.11313617477208
+        }
+      }
+    }
+  ],
+  "removed": [
+    "binding:__vDkFknPrlTarz6Ab800"
+  ]
+}

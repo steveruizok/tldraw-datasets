@@ -1,0 +1,18 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:jQU-e5d4HOApJj8hs6f-R",
+      "props": {
+        "color": "grey",
+        "start": {
+          "x": -10.044016149466572,
+          "y": 18.11313617477209
+        }
+      }
+    }
+  ],
+  "removed": [
+    "binding:S-VeiD_SqbEE3a-ngUB--"
+  ]
+}

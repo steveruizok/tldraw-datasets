@@ -1,0 +1,134 @@
+{
+  "added": [
+    {
+      "x": 1835.0161846072383,
+      "y": 5291.530335167134,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:cvO6DfSYvBbtZFmZ_n8-o",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 292.75,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Chapter X: Lorem ipsum"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "aysfUH9Wl",
+      "typeName": "shape"
+    },
+    {
+      "x": 1835.0161846072383,
+      "y": 5362.631530866647,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:zdEhdjsd4sdu1gGn1Sy56",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 292.75,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Chapter X: Lorem ipsum"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "aysx2TcXp",
+      "typeName": "shape"
+    },
+    {
+      "x": 1835.0161846072383,
+      "y": 5433.732726566161,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:AvppkUjEaGv_iA3nDJiWz",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 292.75,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Chapter X: Lorem ipsum"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "ayszgNEECV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:zButnzG_j7jSHBLhdr9O4",
+      "y": 5220.42913946762
+    }
+  ],
+  "removed": []
+}

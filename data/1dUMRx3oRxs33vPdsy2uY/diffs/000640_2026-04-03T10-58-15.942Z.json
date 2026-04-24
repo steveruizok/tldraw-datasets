@@ -1,0 +1,32 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:UJSuS1Kl15VtaUXEs-qXU",
+      "x": 1934.757747326008
+    },
+    {
+      "id": "shape:USb_knRUraacdSiHv4M77",
+      "props": {
+        "w": 56.7109375,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Engl"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

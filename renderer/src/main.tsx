@@ -14,10 +14,12 @@ const KEEP_TYPES = new Set(['document', 'page', 'shape', 'asset', 'binding'])
 const TLDRAW_LICENSE_KEY =
 	'tldraw-tldraw-2026-07-10/WyIyU3h6ZzhTZyIsWyIqLnRsZHJhdy5jb20iLCIqLnRsZHJhdy5kZXYiLCIqLnRsZHJhdy5jbHViIiwiKi50bGRyYXcud29ya2Vycy5kZXYiXSw5LCIyMDI2LTA3LTEwIl0.+21jrvz5ZFmIvvA/DusCcnFV6Ab1iQQYR+INTqw/i/MmZe/5I/lhdLtqm9nprkQ1MfWL2PeyBmQui1+rjoQS1w'
 
-interface RoomSnapshotLike {
-	schema: unknown
-	documents: Array<{ state: { id: string; typeName: string; [k: string]: unknown } }>
-}
+// Clean id-keyed snapshot shape produced by bin/clean-snapshots.ts:
+//   { "<id>": { id, typeName, ... record fields ... } }
+// `meta` and `lastChangedClock` are stripped; no `schema` field — we use the
+// editor's own current schema at load time.
+type Record_ = { id: string; typeName: string; [k: string]: unknown }
+type CleanSnapshot = { [id: string]: Record_ }
 
 interface RenderOpts {
 	maxDim?: number
@@ -45,11 +47,11 @@ declare global {
 		__tl?: Editor
 		__tlReady?: Promise<Editor>
 		__renderSnapshot?: (
-			snap: RoomSnapshotLike,
+			snap: CleanSnapshot,
 			opts?: RenderOpts
 		) => Promise<RenderResult | null>
 		__prepareSnapshotAtBounds?: (
-			snap: RoomSnapshotLike,
+			snap: CleanSnapshot,
 			bounds: BoundsInput
 		) => Promise<{ pageId: string; shapeCount: number }>
 	}
@@ -60,13 +62,12 @@ window.__tlReady = new Promise<Editor>((r) => {
 	resolveReady = r
 })
 
-function loadSnapshotIntoEditor(editor: Editor, snap: RoomSnapshotLike) {
+function loadSnapshotIntoEditor(editor: Editor, snap: CleanSnapshot) {
 	const store: Record<string, unknown> = {}
-	for (const d of snap.documents) {
-		if (!KEEP_TYPES.has(d.state.typeName)) continue
+	for (const rec of Object.values(snap)) {
+		if (!KEEP_TYPES.has(rec.typeName)) continue
 		// Rewrite asset URLs from tldrawusercontent.com to our Vite proxy so
 		// toImage() can fetch+inline them without CORS errors.
-		const rec = d.state as { typeName: string; props?: Record<string, unknown> }
 		if (rec.typeName === 'asset' && rec.props) {
 			const p = rec.props as { src?: unknown }
 			if (typeof p.src === 'string') {
@@ -76,9 +77,14 @@ function loadSnapshotIntoEditor(editor: Editor, snap: RoomSnapshotLike) {
 				)
 			}
 		}
-		store[d.state.id] = d.state
+		store[rec.id] = rec
 	}
-	editor.store.loadStoreSnapshot({ store: store as never, schema: snap.schema as never })
+	// We don't store the original schema, but since our snapshots come from the
+	// same tldraw version we're loading them into, the editor's current schema
+	// is correct — no migration needed.
+	// eslint-disable-next-line @typescript-eslint/no-explicit-any
+	const schema = (editor.store.schema as any).serialize()
+	editor.store.loadStoreSnapshot({ store: store as never, schema })
 	const pages = editor.getPages()
 	if (pages.length > 0) editor.setCurrentPage(pages[0].id)
 }

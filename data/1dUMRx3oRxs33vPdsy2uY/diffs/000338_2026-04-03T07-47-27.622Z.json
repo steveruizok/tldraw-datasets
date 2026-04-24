@@ -1,0 +1,47 @@
+{
+  "added": [
+    {
+      "x": 4418.816652294332,
+      "y": 3943.680391144513,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:j1B-pyZ6jC6sl66jfmGgx",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 44.8984375,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Boo"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b0X33KVVV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

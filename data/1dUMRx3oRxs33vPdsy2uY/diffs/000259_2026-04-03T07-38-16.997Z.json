@@ -1,0 +1,20 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:SWFi8y-oETUwFQCr8hUUs",
+      "props": {
+        "h": 46.04228117857065,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

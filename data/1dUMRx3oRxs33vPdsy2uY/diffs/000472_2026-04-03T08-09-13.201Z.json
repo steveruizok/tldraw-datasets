@@ -1,0 +1,53 @@
+{
+  "added": [
+    {
+      "x": 4507.979619392749,
+      "y": 2204.721189274658,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:55ecAHqmzbhaQ8LZ4pJ_5",
+      "type": "text",
+      "props": {
+        "color": "red",
+        "size": "m",
+        "w": 78.140625,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "actual"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b13ZAprVV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:uRBL3tTS7SYgPW0m1XXa2",
+      "x": 4459.578794932309,
+      "y": 1947.318006441081
+    }
+  ],
+  "removed": []
+}

@@ -1,0 +1,31 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:nOQBVFVzgtgPNGMO0k6rs",
+      "x": -468.7035057692823,
+      "y": 388.8269604283746,
+      "props": {
+        "size": "s",
+        "w": 85.2421875,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "12:00 PM"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

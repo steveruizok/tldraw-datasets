@@ -2,18 +2,22 @@
 /**
  * Render a PNG per snapshot by driving the local renderer app with Playwright.
  *
- * Spawns `vite` for the renderer (packages/room-history-auditor/renderer),
- * opens a single Chromium page that mounts <Tldraw>, then for each snapshot
- * in <data>/<roomId>/snapshots/*.json calls window.__renderSnapshot(snap) and
- * writes the resulting PNG to <data>/<roomId>/screenshots/<ts>.png.
+ * Iterates <data>/<roomId>/snapshots/*.json (files are named
+ * <6-digit-index>_<ts>.json so lex sort = chronological), and for each writes
+ * <data>/<roomId>/screenshots/<index>_<ts>__x<X>_y<Y>_w<W>_h<H>.png — the
+ * world-space bbox is encoded in the suffix. Snapshots with nothing to draw
+ * get a zero-byte <index>_<ts>.empty sentinel.
  *
- * Optimization: if <data>/<roomId>/diffs/<ts>.json shows no document-level
- * delta from the previous snapshot, the previous PNG is copied instead of
- * re-rendering. This skips the long "idle" stretches in active rooms.
+ * Optimization: if <data>/<roomId>/diffs/<base>.json has empty
+ * added/updated/removed (no semantic change from the previous snapshot), the
+ * previous PNG is copied instead of re-rendering. Disable with
+ * --no-skip-empty-diffs.
  *
  * Usage:
  *   tsx bin/render-screenshots.ts --room=<roomId> [--data=<path>] [--limit=N]
- *       [--from=<ts>] [--skip-existing] [--no-skip-empty-diffs]
+ *       [--from=<base>] [--skip-existing] [--no-skip-empty-diffs]
+ *   (--from matches files whose base name starts with <base>, so either the
+ *   6-digit index prefix or the full <index>_<ts> base works.)
  */
 
 import { spawn } from 'child_process'
@@ -80,9 +84,9 @@ async function waitForServer(url: string, timeoutMs = 30_000) {
 function diffIsEmpty(diffPath: string): boolean {
 	const d = JSON.parse(readFileSync(diffPath, 'utf8'))
 	return (
-		(d.documentsAdded?.length ?? 0) === 0 &&
-		(d.documentsModified?.length ?? 0) === 0 &&
-		(d.documentsRemoved?.length ?? 0) === 0
+		(d.added?.length ?? 0) === 0 &&
+		(d.updated?.length ?? 0) === 0 &&
+		(d.removed?.length ?? 0) === 0
 	)
 }
 

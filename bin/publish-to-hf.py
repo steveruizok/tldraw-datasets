@@ -11,18 +11,24 @@
 Publish tldraw-datasets to the Hugging Face Hub.
 
 One row per room trajectory. Columns:
-  - filename: "<roomId>.jsonl"
-  - jsonl:    Sequence[struct]. Element 0 is the initial snapshot; elements
-              1..N are per-change diffs. Rows where a diff has no document
-              changes (documentsAdded/Modified/Removed all empty) are dropped
-              from both columns.
-  - images:   Sequence[Image]. 1:1 with jsonl. images[0] is the initial
-              snapshot's PNG; images[i>0] is the state after applying diff i.
+  - filename:   "<roomId>.parquet"
+  - room_id:    room identifier
+  - frames:     Sequence[struct]. One entry per non-empty-diff frame that also
+                has a rendered screenshot. Each entry carries the diff plus,
+                if this is a keyframe index (0, 100, 200, ...), the full clean
+                snapshot at that frame.
+  - images:     Sequence[Image]. 1:1 with frames; the rendered PNG showing the
+                state *at* that frame.
+  - thumbnails: Sequence[Image]. 1:1 with frames; square padded thumbnails.
 
-The inner tldraw records (document `state`, `schema`) are stored as JSON
-strings rather than structs — tldraw shape types have combinatorial schemas
-that would explode pyarrow struct inference. Call json.loads() on those
-fields to recover the original record.
+The inner tldraw records are stored as JSON strings rather than structs —
+tldraw records are polymorphic (shape.geo, shape.arrow, binding.arrow, etc.)
+with divergent `props` schemas, which would cause pyarrow struct inference to
+either explode or silently drop fields. Call `json.loads()` on those fields
+to recover the original record.
+
+Frames where the diff is empty (no document changes) or where the screenshot
+is a `.empty` sentinel are dropped — they add no training signal.
 
 Usage:
   uv run bin/publish-to-hf.py --clean-repo                     # push to default repo
@@ -43,6 +49,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from pathlib import Path
 
 from datasets import Dataset, Features, Image, Sequence, Value
@@ -53,13 +60,29 @@ from huggingface_hub.utils import EntryNotFoundError, RepositoryNotFoundError
 HERE = Path(__file__).resolve().parent
 DATA_DEFAULT = HERE.parent / "data"
 
+# Indices at these 6-digit-prefixed frames are keyframes (verbatim copies of
+# snapshots/). Keep in sync with how bin/ populates keyframes/.
+INDEX_RE = re.compile(r"^(\d{6})_")
+
 
 def jdumps(obj) -> str:
     return json.dumps(obj, separators=(",", ":"), ensure_ascii=False)
 
 
-def find_screenshot(shots_dir: Path, ts: str) -> Path | None:
-    prefix = f"{ts}__"
+def parse_base(name: str) -> tuple[int, str] | None:
+    """<index>_<ts>.json → (index, ts). Returns None if name doesn't match."""
+    m = INDEX_RE.match(name)
+    if not m:
+        return None
+    stem = name[: -len(".json")] if name.endswith(".json") else name
+    index = int(m.group(1))
+    ts = stem[len(m.group(0)) :]
+    return index, ts
+
+
+def find_screenshot(shots_dir: Path, base: str) -> Path | None:
+    """Find a rendered PNG (not .empty) for the given <index>_<ts> base."""
+    prefix = f"{base}__"
     for p in shots_dir.iterdir():
         if p.name.startswith(prefix) and p.suffix == ".png":
             return p
@@ -68,141 +91,111 @@ def find_screenshot(shots_dir: Path, ts: str) -> Path | None:
 
 def diff_is_empty(diff: dict) -> bool:
     return (
-        not diff.get("documentsAdded")
-        and not diff.get("documentsModified")
-        and not diff.get("documentsRemoved")
+        not diff.get("added")
+        and not diff.get("updated")
+        and not diff.get("removed")
     )
-
-
-def normalize_snapshot(snap: dict, ts: str) -> dict:
-    tombstones = snap.get("tombstones") or {}
-    return {
-        "kind": "snapshot",
-        "ts": ts,
-        "prev": None,
-        "clock": int(snap.get("clock", 0) or 0),
-        "documentClock": int(snap.get("documentClock", 0) or 0),
-        "tombstoneHistoryStartsAtClock": int(snap.get("tombstoneHistoryStartsAtClock", 0) or 0),
-        "schemaJson": jdumps(snap.get("schema")),
-        "documents": [jdumps(d) for d in snap.get("documents", [])],
-        "tombstones": [{"id": k, "clock": int(v)} for k, v in tombstones.items()],
-        "documentsAdded": [],
-        "documentsModified": [],
-        "documentsRemoved": [],
-        "tombstonesAdded": [],
-        "tombstonesRemoved": [],
-    }
-
-
-def normalize_diff(diff: dict) -> dict:
-    t_added = diff.get("tombstonesAdded") or {}
-    return {
-        "kind": "diff",
-        "ts": diff["ts"],
-        "prev": diff.get("prev"),
-        "clock": int(diff.get("clock", 0) or 0),
-        "documentClock": int(diff.get("documentClock", 0) or 0),
-        "tombstoneHistoryStartsAtClock": int(diff.get("tombstoneHistoryStartsAtClock", 0) or 0),
-        "schemaJson": jdumps(diff.get("schema")),
-        "documents": [],
-        "tombstones": [],
-        "documentsAdded": [jdumps(d) for d in diff.get("documentsAdded", [])],
-        "documentsModified": [jdumps(d) for d in diff.get("documentsModified", [])],
-        "documentsRemoved": list(diff.get("documentsRemoved", [])),
-        "tombstonesAdded": [{"id": k, "clock": int(v)} for k, v in t_added.items()],
-        "tombstonesRemoved": list(diff.get("tombstonesRemoved", [])),
-    }
 
 
 def build_row(data_root: Path, room: str) -> dict:
-    snaps_dir = data_root / room / "snapshots"
-    diffs_dir = data_root / room / "diffs"
-    shots_dir = data_root / room / "screenshots"
-    for d in (snaps_dir, diffs_dir, shots_dir):
+    room_dir = data_root / room
+    diffs_dir = room_dir / "diffs"
+    keyframes_dir = room_dir / "keyframes"
+    shots_dir = room_dir / "screenshots"
+    thumbs_dir = room_dir / "thumbnails"
+    for d in (diffs_dir, shots_dir):
         if not d.is_dir():
             raise SystemExit(f"missing directory: {d}")
 
-    snap_files = sorted(p for p in snaps_dir.iterdir() if p.suffix == ".json")
-    if not snap_files:
-        raise SystemExit(f"no snapshots in {snaps_dir}")
+    diff_files = sorted(p for p in diffs_dir.iterdir() if p.suffix == ".json")
+    if not diff_files:
+        raise SystemExit(f"no diffs in {diffs_dir}")
 
-    jsonl_rows: list[dict] = []
-    images: list[str] = []
-
-    # The "initial snapshot" is the first one with a rendered PNG. Leading
-    # shape-empty snapshots emit a `<ts>.empty` sentinel rather than a PNG; we
-    # skip those and anchor the trajectory on the first frame with content.
-    anchor_idx = next(
-        (i for i, sp in enumerate(snap_files) if find_screenshot(shots_dir, sp.stem) is not None),
-        -1,
+    keyframe_names = (
+        {p.name for p in keyframes_dir.iterdir() if p.suffix == ".json"}
+        if keyframes_dir.is_dir()
+        else set()
     )
-    if anchor_idx < 0:
-        raise SystemExit(
-            f"no snapshot in {snaps_dir} has a rendered screenshot — "
-            f"run `yarn render-screenshots` first."
-        )
-    anchor_sp = snap_files[anchor_idx]
-    anchor_ts = anchor_sp.stem
-    initial = json.loads(anchor_sp.read_text())
-    jsonl_rows.append(normalize_snapshot(initial, anchor_ts))
-    images.append(str(find_screenshot(shots_dir, anchor_ts)))
-    skipped_leading = anchor_idx
 
-    kept = skipped_empty = skipped_no_image = 0
-    for sp in snap_files[anchor_idx + 1 :]:
-        ts = sp.stem
-        diff_path = diffs_dir / f"{ts}.json"
-        if not diff_path.exists():
-            raise SystemExit(f"missing diff for {ts} — run `yarn build-diffs` first")
+    frames: list[dict] = []
+    images: list[str] = []
+    thumbnails: list[str] = []
+    skipped_empty = skipped_no_image = skipped_no_thumb = 0
+
+    for diff_path in diff_files:
+        parsed = parse_base(diff_path.name)
+        if parsed is None:
+            raise SystemExit(f"unexpected filename (no 6-digit prefix): {diff_path.name}")
+        index, ts = parsed
+        base = diff_path.stem
+
         diff = json.loads(diff_path.read_text())
         if diff_is_empty(diff):
             skipped_empty += 1
             continue
-        shot = find_screenshot(shots_dir, ts)
+
+        shot = find_screenshot(shots_dir, base)
         if shot is None:
             skipped_no_image += 1
             continue
-        jsonl_rows.append(normalize_diff(diff))
+
+        thumb = thumbs_dir / f"{base}.png"
+        if not thumb.exists():
+            skipped_no_thumb += 1
+            continue
+
+        keyframe_json: list[str] = []
+        if diff_path.name in keyframe_names:
+            snap = json.loads((keyframes_dir / diff_path.name).read_text())
+            keyframe_json = [jdumps(rec) for rec in snap.values()]
+
+        frames.append(
+            {
+                "index": index,
+                "ts": ts,
+                "is_keyframe": bool(keyframe_json),
+                "keyframe_snapshot_json": keyframe_json,
+                "added_json": [jdumps(r) for r in diff.get("added", [])],
+                "updated_json": [jdumps(r) for r in diff.get("updated", [])],
+                "removed": list(diff.get("removed", [])),
+            }
+        )
         images.append(str(shot))
-        kept += 1
+        thumbnails.append(str(thumb))
 
     print(
-        f"[{room}] snapshots={len(snap_files)} kept={1 + kept} "
-        f"(skipped: leading_empty={skipped_leading}, empty_diff={skipped_empty}, no_image={skipped_no_image})"
+        f"[{room}] diffs={len(diff_files)} kept={len(frames)} "
+        f"(skipped: empty_diff={skipped_empty}, no_image={skipped_no_image}, no_thumb={skipped_no_thumb})"
     )
 
     return {
-        "filename": f"{room}.jsonl",
-        "jsonl": jsonl_rows,
+        "filename": f"{room}.parquet",
+        "room_id": room,
+        "frames": frames,
         "images": images,
+        "thumbnails": thumbnails,
     }
 
 
 def features() -> Features:
-    # Note: Sequence(dict) in datasets is reinterpreted as a dict-of-sequences.
-    # Use the bare-list literal `[dict]` to get a true sequence-of-structs.
-    tomb_struct = {"id": Value("string"), "clock": Value("int64")}
-    jsonl_item = {
-        "kind": Value("string"),
+    # Note: Sequence(dict) in the `datasets` lib is reinterpreted as
+    # dict-of-sequences. Use a bare `[dict]` to get a true sequence-of-structs.
+    frame_struct = {
+        "index": Value("int64"),
         "ts": Value("string"),
-        "prev": Value("string"),
-        "clock": Value("int64"),
-        "documentClock": Value("int64"),
-        "tombstoneHistoryStartsAtClock": Value("int64"),
-        "schemaJson": Value("large_string"),
-        "documents": Sequence(Value("large_string")),
-        "tombstones": [tomb_struct],
-        "documentsAdded": Sequence(Value("large_string")),
-        "documentsModified": Sequence(Value("large_string")),
-        "documentsRemoved": Sequence(Value("string")),
-        "tombstonesAdded": [tomb_struct],
-        "tombstonesRemoved": Sequence(Value("string")),
+        "is_keyframe": Value("bool"),
+        "keyframe_snapshot_json": Sequence(Value("large_string")),
+        "added_json": Sequence(Value("large_string")),
+        "updated_json": Sequence(Value("large_string")),
+        "removed": Sequence(Value("string")),
     }
     return Features(
         {
             "filename": Value("string"),
-            "jsonl": [jsonl_item],
+            "room_id": Value("string"),
+            "frames": [frame_struct],
             "images": Sequence(Image()),
+            "thumbnails": Sequence(Image()),
         }
     )
 

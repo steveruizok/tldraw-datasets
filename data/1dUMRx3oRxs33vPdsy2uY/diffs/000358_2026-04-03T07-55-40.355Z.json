@@ -1,0 +1,29 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:2_Izdq5VG25nqrJr1iz0k",
+      "y": 4618.8863745066155,
+      "props": {
+        "w": 101.5390625,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Idle sta"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

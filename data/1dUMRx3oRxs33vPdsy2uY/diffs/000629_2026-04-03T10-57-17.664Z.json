@@ -1,0 +1,30 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:f9LKq9C5CIaCzQ8UlReYx",
+      "props": {
+        "w": 182.77320953851645
+      }
+    },
+    {
+      "id": "shape:QcgKpNjFzfCj7zs7BXbJK",
+      "props": {
+        "w": 182.77320953851645
+      }
+    },
+    {
+      "id": "shape:atzT7kanVu14cVo83Ptnm",
+      "props": {
+        "w": 182.77320953851645
+      }
+    },
+    {
+      "id": "shape:o-BL7tiniFGFAiB2Cv5LY",
+      "props": {
+        "w": 182.77320953851645
+      }
+    }
+  ],
+  "removed": []
+}

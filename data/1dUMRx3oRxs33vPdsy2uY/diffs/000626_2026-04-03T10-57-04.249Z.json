@@ -1,0 +1,99 @@
+{
+  "added": [
+    {
+      "x": 1134.1633497633882,
+      "y": 1812.2455502102312,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:o-BL7tiniFGFAiB2Cv5LY",
+      "type": "geo",
+      "props": {
+        "w": 180.48884366634243,
+        "h": 43.34844553555924,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "s",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b1uuqz0RQ",
+      "typeName": "shape"
+    },
+    {
+      "x": 1145.5812207624383,
+      "y": 1816.5969830048084,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:62V85cwe0XHbQnjLKNecp",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 198.5234375,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "bulletList",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "dir": "auto"
+                  },
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "dir": "auto"
+                      },
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "Add more d"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b1ygscNEV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

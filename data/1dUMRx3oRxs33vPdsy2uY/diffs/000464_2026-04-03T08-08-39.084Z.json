@@ -1,0 +1,78 @@
+{
+  "added": [
+    {
+      "x": 3998.2390359811807,
+      "y": 1898.0334065920574,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:hL82atramKRrntxsz_tGI",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/ri8AAAAAXDOuLwAAzTQzNwAAZjrNOgAAhTfNNAAAmjVcNwAAFDiuNwAA1zdcNwAAezS4NgAAKTAANAAACi8KLwAAKTCuLwAAezDNMAAAezB7MAAAKTDNMAAAezB7MAAAezApMAAAezB7MAAAKTB7NAAAezBSNAAAKTApNAAAKTApNAAAAACuMwAA"
+          }
+        ],
+        "color": "red",
+        "fill": "solid",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b10MwnLyV",
+      "typeName": "shape"
+    },
+    {
+      "x": 3995.9646594458936,
+      "y": 1906.566468921529,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:jVQfCUn1qiF19vrKjwyJZ",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AACurwAAezBmtgAAezQKtwAAezQftQAAhTdxtQAArjdItQAASDVxsQAAzTRxsQAA9jTNsAAAzTQfsQAAzTTNsAAAzTTNsAAApDTNsAAAUjQpsAAAUjR7sAAAezQpsAAArjMpsAAACjMAAAAAezAKrwAAzTApsAAAUjTNsAAAzTAptAAAHzF7tAAAUjSktAAAezTNtAAAcTHNtAAAHzHNtAAAzTDNtAAAzTDNtAAAezTNtAAAzTDNtAAAezB7tAAAezBStAAAezApsAAAzTDNsAAAri/NsAAAKTAKrwAACi8KrwAAezApsAAAezApsAAAezB7sAAAHyVStAAAezAfsQAAri8psAAA"
+          }
+        ],
+        "color": "red",
+        "fill": "solid",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b11sHBvDV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "asset:519931773",
+      "props": {
+        "src": "https://tldrawusercontent.com/0EwD6sPNU2elc7tpdA-Z6-tldrawFile"
+      }
+    },
+    {
+      "id": "shape:6sOKciMme0JKSq8-o_89T",
+      "x": 4673.761404391708,
+      "y": 1615.096359829499
+    }
+  ],
+  "removed": []
+}

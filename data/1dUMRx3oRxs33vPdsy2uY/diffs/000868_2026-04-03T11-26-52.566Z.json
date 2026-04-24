@@ -1,0 +1,29 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:mssuGWS63EnuR30HXX8iS",
+      "y": 2637.7706378337657,
+      "props": {
+        "h": 61.2576251713267
+      }
+    },
+    {
+      "id": "shape:XTalJPwZ07EBBliR71_Zr",
+      "y": 2643.851799022954
+    },
+    {
+      "id": "shape:dO9IgDtgPAZSEQi8TjTCC",
+      "y": 2653.620300893961
+    },
+    {
+      "id": "shape:hcpww8h5n7D8MSVuOS01j",
+      "y": 2643.851799022954
+    },
+    {
+      "id": "shape:2UIfhf_EZCLgu7SwIuLJX",
+      "y": 2643.851799022954
+    }
+  ],
+  "removed": []
+}

@@ -1,0 +1,35 @@
+{
+  "added": [
+    {
+      "x": 4931.540984798207,
+      "y": 1799.9313249720176,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:DO3J6u3hfw1jkafWW6SkR",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 20,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b15yq2QnV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

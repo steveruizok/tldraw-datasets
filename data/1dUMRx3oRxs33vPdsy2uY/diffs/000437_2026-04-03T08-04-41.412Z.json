@@ -1,0 +1,114 @@
+{
+  "added": [
+    {
+      "x": 3967.7060023926697,
+      "y": 1870.1072045456287,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:dDHNSVLzjXyMsFSq-Sn0B",
+      "type": "geo",
+      "props": {
+        "w": 25.136364035661245,
+        "h": 23.404886579912727,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b0tUbFW9l",
+      "typeName": "shape"
+    },
+    {
+      "x": 4013.57677710887,
+      "y": 1927.466376773591,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:WwhMY6-4o6AeBZKFP2y8n",
+      "type": "geo",
+      "props": {
+        "w": 25.136364035661245,
+        "h": 23.404886579912727,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b0uE7q7PV",
+      "typeName": "shape"
+    },
+    {
+      "x": 3958.9721701931435,
+      "y": 1870.6053706127352,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:I8lhSxBYTRBigxXKNFtVC",
+      "type": "geo",
+      "props": {
+        "w": 1,
+        "h": 1.5238020876197425,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b0v0lOXKV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

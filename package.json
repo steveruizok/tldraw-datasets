@@ -7,7 +7,8 @@
 	"scripts": {
 		"cli": "tsx bin/cli.ts",
 		"build-diffs": "tsx bin/build-diffs.ts",
-		"reconstruct": "tsx bin/reconstruct.ts",
+		"build-keyframes": "tsx bin/build-keyframes.ts",
+		"clean-snapshots": "tsx bin/clean-snapshots.ts",
 		"render-screenshots": "tsx bin/render-screenshots.ts",
 		"build-thumbnails": "tsx bin/build-thumbnails.ts",
 		"renderer:dev": "vite --config renderer/vite.config.ts",

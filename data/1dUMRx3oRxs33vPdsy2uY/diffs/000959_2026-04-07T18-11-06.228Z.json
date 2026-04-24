@@ -1,0 +1,29 @@
+{
+  "added": [
+    {
+      "x": 590.83563290092,
+      "y": 3764.8089277261743,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:Qp-EUGgy829085pu3Lc0J",
+      "type": "image",
+      "props": {
+        "w": 77.00390625,
+        "h": 77.00390625,
+        "assetId": "asset:304052355",
+        "playing": true,
+        "url": "",
+        "crop": null,
+        "flipX": false,
+        "flipY": false,
+        "altText": ""
+      },
+      "parentId": "page:page",
+      "index": "b30ZTqJeV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

@@ -3,22 +3,26 @@
  * Room-history-auditor CLI.
  *
  * Commands:
- *   snapshot    Reconstruct a full RoomSnapshot JSON from the diff chain.
+ *   snapshot    Reconstruct a clean id-keyed snapshot at a given frame by
+ *               loading the closest preceding keyframe and forward-applying
+ *               diffs (deep-merge for `updated`, assign for `added`, delete
+ *               for `removed`).
  *   screenshot  Render a PNG for a snapshot — auto-fit bounds by default,
  *               or a specific world-space box with --bounds.
  *
  * Usage:
- *   cli snapshot   --room <id> --ts <ts> [--out <path>] [--data <path>]
- *   cli screenshot --room <id> --ts <ts> [--out <path>] [--data <path>]
+ *   cli snapshot   --room <id> [--frame <N> | --ts <ts>] [--out <path>] [--data <path>]
+ *   cli screenshot --room <id> [--frame <N> | --ts <ts>] [--out <path>] [--data <path>]
  *                  [--bounds <x,y,w,h>] [--max-dim <N>]
  *
- * --ts accepts the snapshot timestamp as it appears in the filenames
- * (':' replaced with '-'), e.g. 2026-04-03T11-02-58.537Z. Omit --ts to use
- * the latest snapshot.
+ * Frame selection:
+ *   --frame <N>   numeric index (any digit count, zero-padded to 6 internally)
+ *   --ts <ts>     timestamp substring, e.g. 2026-04-03T11-02-58.537Z
+ *   (neither)     latest snapshot
  *
  * --out defaults to:
  *   snapshot    stdout
- *   screenshot  <data>/<room>/screenshots/<ts>__x_y_w_h.png
+ *   screenshot  <data>/<room>/screenshots/<base>__x_y_w_h.png
  */
 
 import { spawn } from 'child_process'
@@ -28,23 +32,14 @@ import { chromium, type Page } from 'playwright'
 import { setTimeout as sleep } from 'timers/promises'
 import { fileURLToPath } from 'url'
 
-interface RawDocument {
-	state: { id: string; [k: string]: unknown }
-	lastChangedClock: number
-}
+type Json = null | boolean | number | string | Json[] | { [k: string]: Json }
+type Record_ = { [k: string]: Json }
+type Snapshot = { [id: string]: Record_ }
 
 interface Diff {
-	ts: string
-	prev: string | null
-	clock: number
-	documentClock: number
-	tombstoneHistoryStartsAtClock: number
-	schema: unknown
-	documentsAdded: RawDocument[]
-	documentsModified: RawDocument[]
-	documentsRemoved: string[]
-	tombstonesAdded: Record<string, number>
-	tombstonesRemoved: string[]
+	added: Record_[]
+	updated: Record_[]
+	removed: string[]
 }
 
 interface Bounds {
@@ -75,8 +70,8 @@ const DATA_DEFAULT = join(HERE, '..', 'data')
 function usage(): never {
 	console.error(
 		`usage:
-  cli snapshot   --room <id> [--ts <ts>] [--out <path>] [--data <path>]
-  cli screenshot --room <id> [--ts <ts>] [--out <path>] [--data <path>]
+  cli snapshot   --room <id> [--frame <N> | --ts <ts>] [--out <path>] [--data <path>]
+  cli screenshot --room <id> [--frame <N> | --ts <ts>] [--out <path>] [--data <path>]
                  [--bounds <x,y,w,h>] [--max-dim <N>]`
 	)
 	process.exit(2)
@@ -84,15 +79,25 @@ function usage(): never {
 
 function parseArgs(argv: string[]): Record<string, string | boolean> {
 	const out: Record<string, string | boolean> = {}
-	for (const arg of argv) {
+	for (let i = 0; i < argv.length; i++) {
+		const arg = argv[i]
 		if (!arg.startsWith('--')) {
 			console.error(`unexpected positional: ${arg}`)
 			usage()
 		}
 		const eq = arg.indexOf('=')
-		const key = (eq < 0 ? arg : arg.slice(0, eq)).slice(2)
-		const val = eq < 0 ? true : arg.slice(eq + 1)
-		out[key] = val
+		if (eq >= 0) {
+			out[arg.slice(2, eq)] = arg.slice(eq + 1)
+			continue
+		}
+		const key = arg.slice(2)
+		const next = argv[i + 1]
+		if (next !== undefined && !next.startsWith('--')) {
+			out[key] = next
+			i++
+		} else {
+			out[key] = true
+		}
 	}
 	return out
 }
@@ -117,68 +122,128 @@ function parseBounds(s: string): Bounds {
 
 // ─── snapshot (reconstruct) ──────────────────────────────────────────────
 
-function listDiffs(diffsDir: string): string[] {
-	return readdirSync(diffsDir)
+function isPlainObject(v: Json): v is Record_ {
+	return typeof v === 'object' && v !== null && !Array.isArray(v)
+}
+
+/** Apply a diff-partial onto a record: deep-merge objects, replace leaves/arrays. */
+function deepMerge(target: Record_, partial: Record_): Record_ {
+	const out: Record_ = { ...target }
+	for (const k of Object.keys(partial)) {
+		const tv = target[k]
+		const pv = partial[k]
+		if (isPlainObject(tv) && isPlainObject(pv)) out[k] = deepMerge(tv, pv)
+		else out[k] = pv
+	}
+	return out
+}
+
+function applyDiff(state: Snapshot, diff: Diff) {
+	for (const rec of diff.added) state[rec.id as string] = rec
+	for (const partial of diff.updated) {
+		const id = partial.id as string
+		const existing = state[id]
+		if (existing) state[id] = deepMerge(existing, partial)
+		else state[id] = partial
+	}
+	for (const id of diff.removed) delete state[id]
+}
+
+function listJson(dir: string): string[] {
+	return readdirSync(dir)
 		.filter((f) => f.endsWith('.json'))
 		.sort()
 }
 
-function reconstructSnapshot(diffsDir: string, targetTs?: string) {
-	const all = listDiffs(diffsDir)
-	if (all.length === 0) throw new Error(`no diffs in ${diffsDir}`)
-	const targetFile = targetTs ? `${targetTs}.json` : all[all.length - 1]
-	const cut = all.indexOf(targetFile)
-	if (cut < 0) throw new Error(`no diff matching ${targetFile} in ${diffsDir}`)
+function indexOf(file: string): number {
+	const m = file.match(/^(\d+)_/)
+	if (!m) throw new Error(`expected '<index>_<ts>.json', got ${file}`)
+	return Number(m[1])
+}
 
-	const docs = new Map<string, RawDocument>()
-	const tombstones: Record<string, number> = {}
-	let clock = 0
-	let documentClock = 0
-	let tombstoneHistoryStartsAtClock = 0
-	let schema: unknown = null
-
-	for (let i = 0; i <= cut; i++) {
-		const diff: Diff = JSON.parse(readFileSync(join(diffsDir, all[i]), 'utf8'))
-		for (const d of diff.documentsAdded) docs.set(d.state.id, d)
-		for (const d of diff.documentsModified) docs.set(d.state.id, d)
-		for (const id of diff.documentsRemoved) docs.delete(id)
-		for (const id in diff.tombstonesAdded) tombstones[id] = diff.tombstonesAdded[id]
-		for (const id of diff.tombstonesRemoved) delete tombstones[id]
-		clock = diff.clock
-		documentClock = diff.documentClock
-		tombstoneHistoryStartsAtClock = diff.tombstoneHistoryStartsAtClock
-		schema = diff.schema
+/**
+ * Resolve the target diff filename from CLI args against a sorted file list.
+ * --frame=<N>  → startsWith the zero-padded 6-digit prefix
+ * --ts=<ts>    → includes the timestamp substring
+ * neither      → the latest file
+ */
+function resolveTarget(all: string[], frame?: string, ts?: string): string {
+	if (frame !== undefined) {
+		const prefix = frame.padStart(6, '0')
+		const hit = all.find((f) => f.startsWith(`${prefix}_`))
+		if (!hit) throw new Error(`no file matching --frame=${frame} (looking for prefix ${prefix}_)`)
+		return hit
 	}
-
-	return {
-		snapshot: {
-			clock,
-			documentClock,
-			tombstones,
-			tombstoneHistoryStartsAtClock,
-			schema,
-			documents: [...docs.values()],
-		},
-		appliedDiffs: cut + 1,
-		ts: all[cut].slice(0, -'.json'.length),
+	if (ts !== undefined) {
+		const hits = all.filter((f) => f.includes(ts))
+		if (hits.length === 0) throw new Error(`no file matching --ts=${ts}`)
+		if (hits.length > 1) throw new Error(`--ts=${ts} is ambiguous (${hits.length} matches)`)
+		return hits[0]
 	}
+	return all[all.length - 1]
+}
+
+function reconstructFromKeyframe(
+	keyframesDir: string,
+	diffsDir: string,
+	targetFile: string
+): { snapshot: Snapshot; keyframeFile: string; applied: number } {
+	const targetIdx = indexOf(targetFile)
+	const keyframes = listJson(keyframesDir)
+	let keyframeFile: string | null = null
+	for (const kf of keyframes) {
+		if (indexOf(kf) <= targetIdx) keyframeFile = kf
+		else break
+	}
+	if (!keyframeFile) {
+		throw new Error(
+			`no keyframe at or before frame ${targetIdx} — expected at least one keyframe <= target`
+		)
+	}
+	const state: Snapshot = JSON.parse(readFileSync(join(keyframesDir, keyframeFile), 'utf8'))
+	const kfIdx = indexOf(keyframeFile)
+
+	const diffs = listJson(diffsDir)
+	let applied = 0
+	for (const diffFile of diffs) {
+		const idx = indexOf(diffFile)
+		if (idx <= kfIdx) continue
+		if (idx > targetIdx) break
+		const diff: Diff = JSON.parse(readFileSync(join(diffsDir, diffFile), 'utf8'))
+		applyDiff(state, diff)
+		applied++
+	}
+	return { snapshot: state, keyframeFile, applied }
 }
 
 function cmdSnapshot(args: Record<string, string | boolean>) {
 	const room = requireArg(args, 'room')
 	const data = (args.data as string | undefined) ?? DATA_DEFAULT
-	const ts = args.ts as string | undefined
+	const frame = typeof args.frame === 'string' ? args.frame : undefined
+	const ts = typeof args.ts === 'string' ? args.ts : undefined
 	const out = args.out as string | undefined
 
 	const diffsDir = join(data, room, 'diffs')
-	const { snapshot, appliedDiffs, ts: resolvedTs } = reconstructSnapshot(diffsDir, ts)
-	const body = JSON.stringify(snapshot)
+	const keyframesDir = join(data, room, 'keyframes')
+
+	const diffs = listJson(diffsDir)
+	if (diffs.length === 0) {
+		console.error(`no diffs in ${diffsDir}`)
+		process.exit(1)
+	}
+	const targetFile = resolveTarget(diffs, frame, ts)
+	const { snapshot, keyframeFile, applied } = reconstructFromKeyframe(
+		keyframesDir,
+		diffsDir,
+		targetFile
+	)
+	const body = JSON.stringify(snapshot, null, 2)
 
 	if (out) {
 		mkdirSync(dirname(out), { recursive: true })
 		writeFileSync(out, body)
 		console.error(
-			`wrote ${out} — ts=${resolvedTs}, applied ${appliedDiffs} diffs, ${snapshot.documents.length} documents`
+			`wrote ${out} — frame=${targetFile}, keyframe=${keyframeFile}, applied ${applied} diffs, ${Object.keys(snapshot).length} records`
 		)
 	} else {
 		process.stdout.write(body)
@@ -251,19 +316,14 @@ async function cmdScreenshot(args: Record<string, string | boolean>) {
 	const room = requireArg(args, 'room')
 	const data = (args.data as string | undefined) ?? DATA_DEFAULT
 	const maxDim = args['max-dim'] ? Number(args['max-dim']) : 1600
-	const tsArg = args.ts as string | undefined
+	const frameArg = typeof args.frame === 'string' ? args.frame : undefined
+	const tsArg = typeof args.ts === 'string' ? args.ts : undefined
 	const boundsArg = args.bounds as string | undefined
 
 	const snapshotsDir = join(data, room, 'snapshots')
-	const all = readdirSync(snapshotsDir)
-		.filter((f) => f.endsWith('.json'))
-		.sort()
-	const targetFile = tsArg ? `${tsArg}.json` : all[all.length - 1]
-	if (!all.includes(targetFile)) {
-		console.error(`snapshot not found: ${targetFile}`)
-		process.exit(1)
-	}
-	const ts = targetFile.slice(0, -'.json'.length)
+	const all = listJson(snapshotsDir)
+	const targetFile = resolveTarget(all, frameArg, tsArg)
+	const base = targetFile.slice(0, -'.json'.length)
 	const snap = JSON.parse(readFileSync(join(snapshotsDir, targetFile), 'utf8'))
 
 	const outDir = join(data, room, 'screenshots')
@@ -275,7 +335,7 @@ async function cmdScreenshot(args: Record<string, string | boolean>) {
 		const viewportH = Math.max(1, Math.round(maxDim * aspect))
 		const defaultOut = join(
 			outDir,
-			`${ts}__x${bounds.x}_y${bounds.y}_w${bounds.w}_h${bounds.h}.png`
+			`${base}__x${bounds.x}_y${bounds.y}_w${bounds.w}_h${bounds.h}.png`
 		)
 		const out = (args.out as string | undefined) ?? defaultOut
 
@@ -291,7 +351,7 @@ async function cmdScreenshot(args: Record<string, string | boolean>) {
 		})
 		mkdirSync(dirname(out), { recursive: true })
 		writeFileSync(out, png)
-		console.error(`wrote ${out} — ts=${ts}, bounds=${bounds.x},${bounds.y},${bounds.w},${bounds.h}, viewport=${viewportW}×${viewportH}`)
+		console.error(`wrote ${out} — base=${base}, bounds=${bounds.x},${bounds.y},${bounds.w},${bounds.h}, viewport=${viewportW}×${viewportH}`)
 		return
 	}
 
@@ -303,12 +363,12 @@ async function cmdScreenshot(args: Record<string, string | boolean>) {
 	})
 	const defaultOut = join(
 		outDir,
-		`${ts}__x${bounds.x}_y${bounds.y}_w${bounds.w}_h${bounds.h}.png`
+		`${base}__x${bounds.x}_y${bounds.y}_w${bounds.w}_h${bounds.h}.png`
 	)
 	const out = (args.out as string | undefined) ?? defaultOut
 	mkdirSync(dirname(out), { recursive: true })
 	writeFileSync(out, bytes)
-	console.error(`wrote ${out} — ts=${ts}, bounds=${bounds.x},${bounds.y},${bounds.w},${bounds.h}`)
+	console.error(`wrote ${out} — base=${base}, bounds=${bounds.x},${bounds.y},${bounds.w},${bounds.h}`)
 }
 
 // ─── dispatch ─────────────────────────────────────────────────────────────

@@ -1,0 +1,41 @@
+{
+  "added": [
+    {
+      "x": 3835.552093781921,
+      "y": 1752.37821485114,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:CJP-eQtgCKVskHp_thAHs",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/Zi64MgAAXDO4MgAAZjJ7LAAA4TbhNgAAXDczNwAAFDJmMgAAXDNcMwAAADSuMwAAADTNMAAAKTTNMAAAUjQANAAAADSuMwAAADSuMwAAzTBSNAAAezB7MAAAADR7MAAAADQANAAAKTQANAAAKTQpNAAAKTApNAAAKTApMAAArjMKLwAACi8KMwAAZi4KLwAAuDIAAAAACi+urwAAri8AtAAAADQptAAAKTBStAAAzTDhtgAAezT2tAAAKTApsAAAKTAptAAAADQptAAArjOuswAAuDK4sgAAuDIKrwAACi+urwAAHyGuswAAri97sAAACi8psAAAAACuswAAHyGuswAAri+urwAAKTApsAAAKTAptAAArjOuswAAXDOurwAACi8psAAAKTApsAAACjMAAAAAuDIAAAAAri8KrwAA"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "aWKsxyTV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:rDDM5qH6msa6JqQQJrzgQ",
+      "x": 3817.6641573008133
+    }
+  ],
+  "removed": []
+}

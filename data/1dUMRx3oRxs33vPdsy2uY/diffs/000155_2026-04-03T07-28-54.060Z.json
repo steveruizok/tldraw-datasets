@@ -1,0 +1,261 @@
+{
+  "added": [
+    {
+      "x": 19.883268806508568,
+      "y": 33.31990150636079,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:u7EJaVX-sVCuBgIAYifDi",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          },
+          {
+            "type": "straight",
+            "path": "AAAAAAAAAAAAAAAAAkwAAAA8"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "shape:JwiqGFTHeemqOzjrBS8Z3",
+      "index": "a8bLE3QV",
+      "typeName": "shape"
+    },
+    {
+      "x": 19.883268806508568,
+      "y": 23.75895195695216,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:kGOzomAkauiRwaGYcwDaY",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          },
+          {
+            "type": "straight",
+            "path": "AAAAAAAAAAAAAAAAAkwAAAA8"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "shape:JwiqGFTHeemqOzjrBS8Z3",
+      "index": "a6pQ5Yzx",
+      "typeName": "shape"
+    },
+    {
+      "x": 19.883268806508568,
+      "y": 13.832643838205968,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:9xrQQ2eEMm-QMuzG2XRdq",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          },
+          {
+            "type": "straight",
+            "path": "AAAAAAAAAAAAAAAAAkwAAAA8"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "shape:JwiqGFTHeemqOzjrBS8Z3",
+      "index": "a5z8Ccc6",
+      "typeName": "shape"
+    },
+    {
+      "x": 9.485956267049914,
+      "y": 33.38042777537771,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:qFUOeNRjkU1lw_2QXQuzD",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "shape:JwiqGFTHeemqOzjrBS8Z3",
+      "index": "a4rGLG1h",
+      "typeName": "shape"
+    },
+    {
+      "x": 9.485956267049914,
+      "y": 23.81947822596908,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:t5tAhxkFPa5j04XrFMhdX",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "shape:JwiqGFTHeemqOzjrBS8Z3",
+      "index": "a3gReO6l",
+      "typeName": "shape"
+    },
+    {
+      "x": 9.485956267049914,
+      "y": 13.893170107222886,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:nEt-u8FgVKCUEU2xdCRdr",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "shape:JwiqGFTHeemqOzjrBS8Z3",
+      "index": "a2wYL11t",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:rXJGpJCP7aKuptiU58UW8",
+      "type": "geo",
+      "props": {
+        "w": 46.04228117857065,
+        "h": 46.04228117857065,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:JwiqGFTHeemqOzjrBS8Z3",
+      "index": "a1i3hCcG",
+      "typeName": "shape"
+    },
+    {
+      "x": 3985.8135711216123,
+      "y": 1857.5672588185369,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:JwiqGFTHeemqOzjrBS8Z3",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "ajnMDHpt",
+      "props": {},
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:F5hMPyTDlDIb1K2iVX7GB",
+      "x": 4043.0273655787146,
+      "y": 1868.8996310056827
+    }
+  ],
+  "removed": [
+    "shape:Z2ZbxmNaxaJNeLCNsx6ZV",
+    "shape:Cp5ev7_7NtoQSnjYq_72s",
+    "shape:LqezVIO07_PnLcRmihWPz",
+    "shape:Zox-q6h-Ss8THYeOYD0-F",
+    "shape:Nlzs_VxO5Uuwi0iVTHDe0",
+    "shape:3QmpA9fmhOYxfRtI6z7-d",
+    "shape:ceNyJTiwyi3TnRt8M3ujL"
+  ]
+}

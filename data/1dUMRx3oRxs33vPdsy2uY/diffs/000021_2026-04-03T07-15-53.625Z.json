@@ -1,0 +1,53 @@
+{
+  "added": [
+    {
+      "x": 1468.2440197667997,
+      "y": 648.9896768473236,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:p1xzx5edLw87UwQ2h8Y62",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "aCh8Vl4V",
+      "props": {},
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:-QMNao1dLVKbsuPXu8xsc",
+      "x": 19.840795795826352,
+      "y": 89.51468006232517,
+      "parentId": "shape:p1xzx5edLw87UwQ2h8Y62",
+      "index": "a1"
+    },
+    {
+      "id": "shape:2gwjxM4XWSdd6RNNz6KHo",
+      "x": 21.866048421505184,
+      "y": 62.82273742782945,
+      "parentId": "shape:p1xzx5edLw87UwQ2h8Y62",
+      "index": "a2eHOq2V"
+    },
+    {
+      "id": "shape:JwD4gPZ1I2LRNhLmuefqC",
+      "x": 30.806725706254383,
+      "y": 64.75337971187082,
+      "parentId": "shape:p1xzx5edLw87UwQ2h8Y62",
+      "index": "a3YcySlV"
+    },
+    {
+      "id": "shape:r3UWvin1vG1-UsFEvf6Yu",
+      "x": 43.117896411841684,
+      "y": 64.86868606574149,
+      "parentId": "shape:p1xzx5edLw87UwQ2h8Y62",
+      "index": "a4aj2dKV"
+    }
+  ],
+  "removed": [
+    "shape:08g7Tldw3O6CBznLdvq5_",
+    "shape:0cJKfKaR0Y3fnr2seOz1K",
+    "shape:B2YCyf6fBOlgJ7lVensxF",
+    "shape:MowuXanoKFwGKugf0g_Ks"
+  ]
+}

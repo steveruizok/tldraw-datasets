@@ -1,0 +1,51 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:I7QG5x9J9Dn1quVf4nl4j",
+      "x": 4455.544654932376,
+      "props": {
+        "w": 55.99431777023091,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "of 500"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:pBKy6caQMNeWS4LsPGqmN",
+      "props": {
+        "w": 79.32133691085994,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Page 220"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

@@ -1,0 +1,37 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:WKgOU5VZJZdMdgdwxZr2S",
+      "props": {
+        "w": 135.328125,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Cover view"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:dBbFn4UuwfwaxnCXpp8Ll",
+      "props": {
+        "h": 56.85877043297934
+      }
+    }
+  ],
+  "removed": [
+    "shape:vEr_uAp8wj918wv54qGPA",
+    "shape:i9SbHFaft_K4GdlG6w_pu"
+  ]
+}

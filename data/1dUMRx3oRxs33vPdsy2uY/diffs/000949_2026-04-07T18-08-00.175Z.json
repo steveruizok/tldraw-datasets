@@ -1,0 +1,18 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "asset:423320487",
+      "props": {
+        "src": "https://tldrawusercontent.com/URD7tm7Mi2s7VOKK41JhB-tldraw_lockup_black-svg"
+      }
+    },
+    {
+      "id": "shape:-2-33P7h6FyThXmkIJKyo",
+      "y": 4036.8230598404925
+    }
+  ],
+  "removed": [
+    "shape:jCDqKfzHpU-tVpE4bviRk"
+  ]
+}

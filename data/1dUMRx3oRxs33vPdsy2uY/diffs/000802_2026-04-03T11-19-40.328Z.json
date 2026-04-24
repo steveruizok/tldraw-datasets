@@ -1,0 +1,124 @@
+{
+  "added": [
+    {
+      "x": -331.54015160811383,
+      "y": 768.6407475075976,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:_4jx8PR3rACMGMX9K6UAg",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 141.8359375,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Author of book"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b2I3YOZ1V",
+      "typeName": "shape"
+    },
+    {
+      "x": -331.54015160811383,
+      "y": 695.2321017353606,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:xvTlbc2as-Z_awOYs7bTo",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 266.41185088140173,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": false,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Title of Book With a Long Name"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b2FzhCZYI",
+      "typeName": "shape"
+    },
+    {
+      "x": -440.9172072936667,
+      "y": 661.0532700168817,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 0.5,
+      "id": "shape:_9PKjRtlHkcSi6EfHqJ3B",
+      "type": "geo",
+      "props": {
+        "w": 83.91573970367733,
+        "h": 133.15453843695798,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "grey",
+        "labelColor": "black",
+        "fill": "fill",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "a2cI62jGV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

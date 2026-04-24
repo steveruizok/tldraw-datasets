@@ -1,0 +1,18 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:r3UWvin1vG1-UsFEvf6Yu",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AAAfLQAAAAC4NgAAAACuOQAAALRcPQAAAAC4NgAAZq4UOAAAw7VcOQAAAAAUMgAAAAAKMwAAAABxNQAAAADXNwAAAAAAOAAAZq7sNQAAZq7DNQAAH6GaNQAAAAC4MgAAAAC4MgAAAAC4MgAAAAC4MgAA"
+          }
+        ],
+        "isComplete": true
+      }
+    }
+  ],
+  "removed": []
+}

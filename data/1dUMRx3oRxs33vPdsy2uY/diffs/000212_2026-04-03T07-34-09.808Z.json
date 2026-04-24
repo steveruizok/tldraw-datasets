@@ -1,0 +1,78 @@
+{
+  "added": [
+    {
+      "x": 4482.496188114881,
+      "y": 2747.594711706989,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:HqDJV1tLMzlNno539at0R",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/cbEAAAAAHyEAAAAA9jpcMwAAwzwzOQAAKTozOQAAXDxSOAAAMztSOAAAcTUKNwAAMzfhNgAAjzauMwAArjNcMwAArjOPNgAAPTZmNgAAFDYUNgAAFDJmNgAAZjKPNgAAuDKPNgAAuDYAOgAAzTAfNQAAFDK4NgAAZjKuMwAAuDK4MgAACjMKMwAAFDIUMgAAFDJmMgAAwzHDMQAAcbFxMQAAH7UAAAAAZrJxMQAACrMUMgAAPbauJwAAj7YUMgAAALQUNgAAXLMKMwAAj7ZcMwAAuLZmNgAA4ba4NgAAXLO4NgAAXLO4NgAAuLa4NgAAuLa4NgAAuLa4NgAAuLaPNgAACrO4NgAAuLKPNgAAZrY9NgAA4bjXOQAAAAAfNQAAe7gUOAAAw7UUMgAAM7cAOAAAFLYAAAAAuLZxMQAAFLbDNQAAFLLDNQAAFLLDMQAA"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b043d1jEV",
+      "typeName": "shape"
+    },
+    {
+      "x": 4008.546689042676,
+      "y": 2082.875385687717,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:R2cRAjlvKj_Y_Q514DeWN",
+      "type": "geo",
+      "props": {
+        "w": 21.636490457059153,
+        "h": 21.636490457059153,
+        "geo": "ellipse",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "auz4hjzll",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:lB64K7lM0bNwx3AK1OiDm",
+      "x": 4229.023825053086,
+      "y": 2744.137264773282
+    }
+  ],
+  "removed": []
+}

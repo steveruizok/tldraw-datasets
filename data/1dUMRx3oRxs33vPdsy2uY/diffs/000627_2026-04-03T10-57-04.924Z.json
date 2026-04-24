@@ -1,0 +1,44 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:62V85cwe0XHbQnjLKNecp",
+      "props": {
+        "w": 294.7890625,
+        "richText": {
+          "content": [
+            {
+              "type": "bulletList",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "dir": "auto"
+                  },
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "dir": "auto"
+                      },
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "Add more dictionar"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

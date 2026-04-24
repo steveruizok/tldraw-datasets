@@ -1,0 +1,85 @@
+{
+  "added": [
+    {
+      "x": 364.24040415110017,
+      "y": 1831.259658080468,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:l2pywIqV9obmlcX_Y2Pwa",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 75.7421875,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "English "
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b1WMIrz2l",
+      "typeName": "shape"
+    },
+    {
+      "x": 447.1041384492888,
+      "y": 1841.264526494597,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:AFNAfcFlfaoMq7YIBcTt1",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/Ci8AAAAAHzEAAAAAKTAAAAAACjMAAAAACjOuKwAACjN7LAAAHzHNMAAAzTAfMQAAFDKuJwAAZi5mLgAAri8pMAAAZjIfLQAAuDJ7LAAACjMpMAAACjN7MAAAXDN7MAAACjN7MAAAXDPNMAAACjN7MAAAezAfLQAAzTAfLQAAuDIpMAAACjPDLQAAzTB7LAAAKTB7LAAAezCuKwAAKTB7LAAAKTCuKwAAKTB7LAAAriuuKwAAriuuKwAAri8AAAAAZi4AAAAACi8AAAAAri+uqwAAuDIpsAAApDQKswAA9jRcswAAHzWuswAA9jSuswAAADSuswAAzTAKswAAezB7sAAAKTAfrQAAezCuqwAAKTB7sAAAKTApsAAArispsAAAeywpsAAArispsAAAKTCuswAAeywpsAAArisfsQAAZioKrwAAZioKrwAAHyGurwAAriuuqwAAriuuqwAAHyGurwAAAABxsQAAAAAfsQAAAAAKrwAAAAApsAAA"
+          }
+        ],
+        "color": "black",
+        "fill": "fill",
+        "dash": "draw",
+        "size": "s",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b1XdKzz48",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:T07aWHzXJX67UxLlVldwb",
+      "y": 1811.969392071098,
+      "props": {
+        "h": 256.84814862609767
+      }
+    }
+  ],
+  "removed": []
+}

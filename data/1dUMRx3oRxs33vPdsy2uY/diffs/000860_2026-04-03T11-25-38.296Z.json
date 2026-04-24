@@ -1,0 +1,173 @@
+{
+  "added": [
+    {
+      "x": 562.6367503795973,
+      "y": 5.542332823802553,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:r8U3UQC8G20aO-3KGlxRn",
+      "type": "geo",
+      "props": {
+        "w": 1.644820867194558,
+        "h": 3.9278900072247676,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "fill",
+        "size": "s",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:EaysWBUUbnhJ9BK62f5IA",
+      "index": "a8zqz6Pt",
+      "typeName": "shape"
+    },
+    {
+      "x": 532.3886620499788,
+      "y": 4.558073647949641,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:_me_0VG9qhXiX1bQbmZKA",
+      "type": "geo",
+      "props": {
+        "w": 21.40650083512381,
+        "h": 6.935192292919164,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "fill",
+        "size": "s",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:EaysWBUUbnhJ9BK62f5IA",
+      "index": "a3zySxoRX",
+      "typeName": "shape"
+    },
+    {
+      "x": 528.8092633873562,
+      "y": 0.9083160732579927,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:t3ZNuJBHcLgD5NeVCrpbL",
+      "type": "geo",
+      "props": {
+        "w": 33.62590029479496,
+        "h": 13.82674555042945,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "s",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:EaysWBUUbnhJ9BK62f5IA",
+      "index": "a2zt7zskb",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:TIOeQZ7c7qa6Wo76sfQXv",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 85.2421875,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 0.7782511236141905,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "12:00 PM"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:EaysWBUUbnhJ9BK62f5IA",
+      "index": "a1zr3csXV",
+      "typeName": "shape"
+    },
+    {
+      "x": 4822.184389623586,
+      "y": 2616.658801745531,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:EaysWBUUbnhJ9BK62f5IA",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "b2jnF9U8G",
+      "props": {},
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:hoPmvbadWYoHTI-JARXgh",
+      "x": 4083.54296125845
+    }
+  ],
+  "removed": []
+}

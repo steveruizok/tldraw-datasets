@@ -1,0 +1,43 @@
+{
+  "added": [
+    {
+      "id": "asset:1274900237",
+      "type": "image",
+      "typeName": "asset",
+      "props": {
+        "name": "Lockup-Black.png",
+        "src": "",
+        "w": 717,
+        "h": 185,
+        "fileSize": 6453,
+        "mimeType": "image/png",
+        "isAnimated": false
+      }
+    },
+    {
+      "x": 390.95133643736176,
+      "y": 3803.1714132209295,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:jCDqKfzHpU-tVpE4bviRk",
+      "type": "image",
+      "props": {
+        "w": 717,
+        "h": 185,
+        "assetId": "asset:1274900237",
+        "playing": true,
+        "url": "",
+        "crop": null,
+        "flipX": false,
+        "flipY": false,
+        "altText": ""
+      },
+      "parentId": "page:page",
+      "index": "b2wwbsPRV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

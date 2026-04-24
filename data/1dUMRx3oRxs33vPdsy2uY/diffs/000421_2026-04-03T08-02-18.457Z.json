@@ -1,0 +1,41 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:dfZ5nEp0BQOaaBqvIFn9z",
+      "x": 4731.689856059115,
+      "index": "b0iRakVHV"
+    },
+    {
+      "id": "shape:ncdb6x1RUgSd8HaqIJWdQ",
+      "x": 4731.689856059115,
+      "index": "b0jNQPsmV"
+    },
+    {
+      "id": "shape:YYPgqEHGoUmpn53pIAH04",
+      "x": 4731.689856059115,
+      "index": "b0kUeBvNl"
+    },
+    {
+      "id": "shape:ZV-eqe1jxK6SFgoZipn9K",
+      "x": 4725.228334082311,
+      "index": "b0lAHlW9V"
+    },
+    {
+      "id": "shape:i54x5szr41Sy9T63f6udM",
+      "x": 4743.107727058165,
+      "index": "b0mDOFWHV"
+    },
+    {
+      "id": "shape:XeEdRNZbwqoxQ2keNd48X",
+      "x": 4743.107727058165,
+      "index": "b0ng5CZUG"
+    },
+    {
+      "id": "shape:TnjDf-3gp07XJCraqaG18",
+      "x": 4743.107727058165,
+      "index": "b0ogUvoPl"
+    }
+  ],
+  "removed": []
+}

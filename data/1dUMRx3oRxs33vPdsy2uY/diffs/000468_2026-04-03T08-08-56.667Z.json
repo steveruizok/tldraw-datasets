@@ -1,0 +1,79 @@
+{
+  "added": [
+    {
+      "x": 4255.743672444723,
+      "y": 2087.416852221109,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:5_YeLeUzP5-LSSH5neXwT",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AABmqgAA"
+          }
+        ],
+        "color": "red",
+        "fill": "fill",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b12A8gH3V",
+      "typeName": "shape"
+    },
+    {
+      "x": 4060.846859985302,
+      "y": 1828.8657214577588,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:LEVod9w8QF0M_AD4cLL0v",
+      "type": "image",
+      "props": {
+        "w": 168,
+        "h": 161,
+        "assetId": "asset:443374736",
+        "playing": true,
+        "url": "",
+        "crop": null,
+        "flipX": false,
+        "flipY": false,
+        "altText": ""
+      },
+      "parentId": "page:page",
+      "index": "b0wkx7kmt",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:LkJygvgU0KNSmljrG60SX",
+      "x": 4250.845178749083,
+      "y": 2077.602522238696
+    },
+    {
+      "id": "shape:CswG9R0oRvQxOo7y-m69u",
+      "x": 4256.369582324725,
+      "y": 2088.8373680948685,
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AABmqgAAAAAfrQAAAABmrgAAAAAKrwAAAAAKrwAAAADDsQAAAAAAtAAAAACuswAAAACuswAAAAAUsgAAAACurwAAAABmsgAAAAAptAAAAABStAAAAAAUsgAAAADDsQAAAAAUsgAAAADDtQAAAAAfrQAAAAAKrwAAAAAKrwAAAACurwAAAAAKrwAAAACurwAAAAAKrwAAAAAKrwAAAAAfpQAAAABmLgAAAAAKLwAAAAAKLwAArivDMQAAeywUMgAAZioKLwAArisKLwAAAADDLQAAAADDLQAAAABmLgAAAABmLgAAAABmLgAAAABmLgAAAAAKLwAAAACuLwAAAAAKLwAAAAAKLwAAAAAKLwAAAACuLwAAAAAKLwAAAAAKLwAAAAAKLwAAAACuLwAAAAAKLwAAAABmLgAArqtmKgAA"
+          }
+        ],
+        "isComplete": true
+      }
+    }
+  ],
+  "removed": []
+}

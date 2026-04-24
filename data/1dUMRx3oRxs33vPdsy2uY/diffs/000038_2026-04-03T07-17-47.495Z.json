@@ -1,0 +1,33 @@
+{
+  "added": [
+    {
+      "id": "binding:X2_vF000Q1d8dI5e5znan",
+      "type": "arrow",
+      "fromId": "shape:JttGKYHhLqh2q0FRzzpfN",
+      "toId": "shape:Eh4AsTkFHRoJ2ADv5_y2r",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0.5207069409020035,
+          "y": 0.11475904683746649
+        },
+        "snap": "none",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:JttGKYHhLqh2q0FRzzpfN",
+      "props": {
+        "start": {
+          "x": 5.67323965583455e-14,
+          "y": -342.81145978335866
+        }
+      }
+    }
+  ],
+  "removed": []
+}

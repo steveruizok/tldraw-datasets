@@ -1,0 +1,30 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:BgBGgob4hB_yRgKognXOr",
+      "props": {
+        "richText": {
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Forward"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

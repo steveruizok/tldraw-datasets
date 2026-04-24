@@ -1,0 +1,73 @@
+{
+  "added": [
+    {
+      "x": 2265.902369021987,
+      "y": 1632.179864746142,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:QCBsyi_LwfMlI6tZLi7C0",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AAAfrQAACjPDrQAA1zkAAAAACjsAAAAArjsAAAAAmjwAAAAApDwAAAAAhTwAAAAApDwAAAAAwzsAAAAA7DkAAAAAhTsAAAAAPToAAAAAzTQAAAAAzTQAAAAAezQAAAAA"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b23T3HZcV",
+      "typeName": "shape"
+    },
+    {
+      "x": 2272.703329786238,
+      "y": 1641.011685656181,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:jgv0XjUtoTPlThSycGfMt",
+      "type": "draw",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/AAB7rAAAAAB7sAAAAADNsAAAAADNsAAAAABStAAAAABmtgAAAADDuQAAAAAfuwAAAAAKuQAAAADXtwAAAADhuAAAAACutwAAAABxtQAAAAAftQAAAABmsgAAAAAptAAAAAAptAAAAAAAtAAAAABcswAAAABcswAAAABStAAAAABmsgAAAACktAAAAADNtAAAAAD2tAAAAAC4tgAAAAD2tAAAAAAftQAAAAAftQAAAAC4sgAAAABmsgAAAADNtAAAAADNtAAAAABmsgAAAAAUsgAAAADDsQAAAAAUsgAAAADDsQAAAADNtAAAAADNtAAAAADDsQAAAACPuAAAAADstQAAAADDtQAAAADNsAAAAADDsQAAAADDsQAAAADDsQAAAAAUsgAAAADDsQAAAAAUsgAAAADDsQAAAADDsQAAAADDsQAAAADDsQAAAADDsQAAAABxsQAAAAAfsQAAAAB7sAAA"
+          }
+        ],
+        "color": "black",
+        "fill": "semi",
+        "dash": "draw",
+        "size": "m",
+        "isComplete": true,
+        "isClosed": false,
+        "isPen": false,
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "parentId": "page:page",
+      "index": "b24eR7C4V",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:99yfQ0SM8D9pKxyHxd3JR",
+      "y": 1614.5345928461986
+    }
+  ],
+  "removed": [
+    "shape:w4cMMAxoB_F9g7OXJ8Ylp"
+  ]
+}

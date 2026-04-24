@@ -1,0 +1,810 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:-Emm4nbS226KoOqWlW235",
+      "x": 2503.325578581763
+    },
+    {
+      "id": "shape:w_bKrohsQ1yHlji9v340k",
+      "x": 4100.508671369804
+    },
+    {
+      "id": "shape:TDIYwL1LlClI6XNlFPgOZ",
+      "x": 4837.921463836705
+    },
+    {
+      "id": "shape:MN8n-_cxDnBImZJtaqsd4",
+      "x": 3242.346073783259
+    },
+    {
+      "id": "shape:ncaW77BMOBPlgmxnrgysz",
+      "x": 2505.7896895508347
+    },
+    {
+      "id": "shape:pAehHNY0USozc4Sn40lp4",
+      "x": 2540.520891081763
+    },
+    {
+      "id": "shape:Yq2xHddjuq32sfl-8lOYN",
+      "x": 4137.703983869804
+    },
+    {
+      "id": "shape:EMbXGen_ZcYeO7qQwLPOO",
+      "x": 4875.116776336703
+    },
+    {
+      "id": "shape:pbFUXMDF3D6Pu-bwUiE83",
+      "x": 3279.5413862832584
+    },
+    {
+      "id": "shape:IKVtYWPfQDk3tdzMcBkRV",
+      "x": 2542.9850020508347
+    },
+    {
+      "id": "shape:xstoL3fHQONbqarYRWyzK",
+      "x": 2511.38140267036
+    },
+    {
+      "id": "shape:1HYtkAguiO5wRdDxtuMQK",
+      "x": 4840.8300873478565
+    },
+    {
+      "id": "shape:Yd4B2nwjo_LxZMXJHaQch",
+      "x": 4108.5644954584
+    },
+    {
+      "id": "shape:rMikV4EBSwublzNfD_4ub",
+      "x": 4845.977287925301
+    },
+    {
+      "id": "shape:nANQvebW8wicjsvAtvIoi",
+      "x": 4146.440991274254
+    },
+    {
+      "id": "shape:017Vv7ZII5LuGD4KyHa6F",
+      "x": 4883.853783741153
+    },
+    {
+      "id": "shape:9vJadq3K5LHncQgtvgl3Z",
+      "x": 3250.401897871856
+    },
+    {
+      "id": "shape:t-1VuqdxketfFYinSr6jZ",
+      "x": 3288.2783936877086
+    },
+    {
+      "id": "shape:Ve18XDvc2_g7v8umUi9ra",
+      "x": 2513.8455136394314
+    },
+    {
+      "id": "shape:Tk1Vb0FYYlslPV04r4Xr6",
+      "x": 2551.722009455283
+    },
+    {
+      "id": "shape:gUiWUcRXdpftRVVPcOM5C",
+      "x": 4108.5644954584
+    },
+    {
+      "id": "shape:-eDAfK6tMZAbOrBwAcvHO",
+      "x": 4845.977287925301
+    },
+    {
+      "id": "shape:gaF-dRht1vvmRMa9lKoeR",
+      "x": 3250.401897871856
+    },
+    {
+      "id": "shape:jBM2ZkKaCY--zS-Ki1IbZ",
+      "x": 2512.509854995021
+    },
+    {
+      "id": "shape:GFHkHwmb1PUWLLN5QzuEN",
+      "x": 2608.3047238694326
+    },
+    {
+      "id": "shape:IUUBYuGUEaQKJ0I-x3wNc",
+      "x": 3038.905020361857
+    },
+    {
+      "id": "shape:UowcMus8_Kp-NFjjteY5e",
+      "x": 2505.7896895508347
+    },
+    {
+      "id": "shape:54hr-GI3JUQTomwKqanyl",
+      "x": 2656.93962890696
+    },
+    {
+      "id": "shape:Qi3eOc0YSBZDY_WdKgx3X",
+      "x": 2655.042872357011
+    },
+    {
+      "id": "shape:VI2RQEMTaZVMdgC9Bxzdd",
+      "x": 2655.042872357011
+    },
+    {
+      "id": "shape:xInj4KD2cmYawR1TstqSN",
+      "x": 2862.9639979128688
+    },
+    {
+      "id": "shape:gqCPZqf3Rs4RIcLkO1j8g",
+      "x": 2862.9639979128688
+    },
+    {
+      "id": "shape:LJuUZZBSWHi2xdbLli1rU",
+      "x": 2723.196715449279
+    },
+    {
+      "id": "shape:4SojigqJ23h1QCRbREub2",
+      "x": 2723.196715449279
+    },
+    {
+      "id": "shape:iXl6cGIcNjucI9jIarQk8",
+      "x": 2523.6182642069048
+    },
+    {
+      "id": "shape:iFvWnioLzPvjWtRO7lYaS",
+      "x": 4853.066948884401
+    },
+    {
+      "id": "shape:_QDf38ZQY2EGbShox7a6J",
+      "x": 2579.4042499670377
+    },
+    {
+      "id": "shape:2ymaH-RWDFeK9AWonSXWw",
+      "x": 4908.852934644534
+    },
+    {
+      "id": "shape:inVQvtyzxyYYEtEsWoPTD",
+      "x": 2523.6182642069048
+    },
+    {
+      "id": "shape:gflhAMU10eFTsXvzCYOOv",
+      "x": 4853.066948884401
+    },
+    {
+      "id": "shape:p2BZ4_5W6f5gcOLEl6bYl",
+      "x": 2523.6182642069048
+    },
+    {
+      "id": "shape:v15MFmtYfooG5n4quoi-y",
+      "x": 4853.066948884401
+    },
+    {
+      "id": "shape:vcsg_3ux3U5t3BaXer1D3",
+      "x": 2579.4042499670377
+    },
+    {
+      "id": "shape:EuNKFxE50eC019wgeBevG",
+      "x": 4908.852934644534
+    },
+    {
+      "id": "shape:dEfVfAO_1r8apvqM7Y06x",
+      "x": 2579.4042499670377
+    },
+    {
+      "id": "shape:6AzhmQj8IOi6ewf3TzHe0",
+      "x": 4908.852934644534
+    },
+    {
+      "id": "shape:sjwNqHUVfWnTsQOdIqTGl",
+      "x": 2963.764348956664
+    },
+    {
+      "id": "shape:eu06A0jW8zufR6VKcBJvr",
+      "x": 2963.764348956664
+    },
+    {
+      "id": "shape:YoREjQtbd4HRVYfwe2yit",
+      "x": 4559.063315325482
+    },
+    {
+      "id": "shape:KxSXh5Pbu2nfCzHHDu6ft",
+      "x": 5296.476107792383
+    },
+    {
+      "id": "shape:z1YKQLay-7x-S9-iY1bcc",
+      "x": 3700.900717738938
+    },
+    {
+      "id": "shape:zGdSNcD9j6QwHn1s_pEh1",
+      "x": 2964.6900671547182
+    },
+    {
+      "id": "shape:4su2N13besUG3F6Xv0WOB",
+      "x": 2779.2389966278497
+    },
+    {
+      "id": "shape:imcwFW-qsB_KeS4rtYEwm",
+      "x": 2779.2389966278497
+    },
+    {
+      "id": "shape:EotlIiWa9n5cf8SBFJR-x",
+      "x": 3019.8066301352346
+    },
+    {
+      "id": "shape:St4UjUcHP9oyyCasUvUvB",
+      "x": 3019.8066301352346
+    },
+    {
+      "id": "shape:Ag9te-CcDsUKrkq3wiAwY",
+      "x": 4615.105596504052
+    },
+    {
+      "id": "shape:vXimw_cCklFP9j_1-taeP",
+      "x": 5352.518388970953
+    },
+    {
+      "id": "shape:abwRYLT0AyeIEve-JdJZz",
+      "x": 3756.9429989175082
+    },
+    {
+      "id": "shape:tt0Cc3BrnyDN8TF_hxMID",
+      "x": 4617.927131156168
+    },
+    {
+      "id": "shape:fzgZypsfoKDpT2z0K_0uP",
+      "x": 5355.339923623069
+    },
+    {
+      "id": "shape:0uoP4K0g4Y01Sp1h4cyxr",
+      "x": 3759.7645335696234
+    },
+    {
+      "id": "shape:I2HHsNP-9F9XL25tS6Yqq",
+      "x": 3025.87306492587
+    },
+    {
+      "id": "shape:WxEk0O9dItg6GbQorqtoC",
+      "x": 3020.7323483332884
+    },
+    {
+      "id": "shape:v1P38xRQRXzE5Bi_JdHx4",
+      "x": 2733.7178560385646
+    },
+    {
+      "id": "shape:qNXJrAJ24dYkBLBBCwVIz",
+      "x": 2733.7178560385646
+    },
+    {
+      "id": "shape:TOa2kgAKF1gE4Z3mVPgTc",
+      "x": 2974.2854895459495
+    },
+    {
+      "id": "shape:lJtMHgfYPVyjSKIzNdw2m",
+      "x": 2793.3577934671353
+    },
+    {
+      "id": "shape:9uQnX75Mq_cv9DQ3khDq9",
+      "x": 2793.3577934671353
+    },
+    {
+      "id": "shape:7Kk4p4ENaJEytPEeWxlj1",
+      "x": 3033.92542697452
+    },
+    {
+      "id": "shape:kzvKjM94n9ASI6Nlj7xX2",
+      "x": 2726.74888558089
+    },
+    {
+      "id": "shape:Q49qu4NbTeJXhEhaSvPHz",
+      "x": 2538.6394047961903
+    },
+    {
+      "id": "shape:BUVz2LpHuD3BxRLCBrtjN",
+      "x": 4868.088089473686
+    },
+    {
+      "id": "shape:TazH5r42Ep1Arr9U_r2N3",
+      "x": 2594.4253905563232
+    },
+    {
+      "id": "shape:O3DVxe5-8ilpz1L2qbtDX",
+      "x": 4923.87407523382
+    },
+    {
+      "id": "shape:YXMnPnqdBB8sRLEqjXaB-",
+      "x": 2538.6394047961903
+    },
+    {
+      "id": "shape:twRahhJIUgxCpFTLpHx-S",
+      "x": 4868.088089473686
+    },
+    {
+      "id": "shape:k6SzoaAW9psRa1fogbgrx",
+      "x": 2538.6394047961903
+    },
+    {
+      "id": "shape:NZss2oT7jjmtvrKIuZOho",
+      "x": 4868.088089473686
+    },
+    {
+      "id": "shape:Wx_fJFa7GExOh_qo835f5",
+      "x": 2594.4253905563232
+    },
+    {
+      "id": "shape:VAcBOdAYKLcAMCUd7VOvQ",
+      "x": 4923.87407523382
+    },
+    {
+      "id": "shape:2feyz3fzGHpibXoD4E36J",
+      "x": 2594.4253905563232
+    },
+    {
+      "id": "shape:Qgd_3YYTaAEVHqzvu8wQt",
+      "x": 4923.87407523382
+    },
+    {
+      "id": "shape:6a2pKB9SjCBTTsqt5Mp0K",
+      "x": 2639.9913978722143
+    },
+    {
+      "id": "shape:MVtH753ULv23z1GMEJwl7",
+      "x": 4969.4400825497105
+    },
+    {
+      "id": "shape:PsmFwReMtnOQSHldVHe28",
+      "x": 4154.977529655809
+    },
+    {
+      "id": "shape:2RqPVLVanI-rEoruqeF5o",
+      "x": 4892.390322122708
+    },
+    {
+      "id": "shape:eYybdNo_6QaNHTTNl_fMt",
+      "x": 3296.8149320692637
+    },
+    {
+      "id": "shape:wv-Gy4edq_EwbSz3uG2f6",
+      "x": 2560.2585478368383
+    },
+    {
+      "id": "shape:kFElNjMpuN2H566dOqj5C",
+      "x": 4646.780680230948
+    },
+    {
+      "id": "shape:ptx1L5ElbN9XdolZaFCxh",
+      "x": 5384.193472697847
+    },
+    {
+      "id": "shape:brH9qJNlsV2jJV-zhZ5Gv",
+      "x": 3052.061698411978
+    },
+    {
+      "id": "shape:mUukmmHAeUGOB9BnECX42",
+      "x": 3787.165864067502
+    },
+    {
+      "id": "shape:wRbUda4z_FWaMtFFHEhOD",
+      "x": 4646.780680230948
+    },
+    {
+      "id": "shape:yBrDrk2WAPe4Po9Lvokx0",
+      "x": 5384.193472697847
+    },
+    {
+      "id": "shape:FHOXVyPrmrexI1B-A9Zsr",
+      "x": 3052.061698411978
+    },
+    {
+      "id": "shape:yCiK7dZ_goTHo1wUboPYY",
+      "x": 3787.165864067502
+    },
+    {
+      "id": "shape:UVqY8IHcTks-5eNQUwbN1",
+      "x": 4348.546391482732
+    },
+    {
+      "id": "shape:dhhamZcjhxkAqU_lJRMKu",
+      "x": 5085.959183949632
+    },
+    {
+      "id": "shape:m_MKxPo7mZNzgndEkitA8",
+      "x": 2761.633228849133
+    },
+    {
+      "id": "shape:R3RRPfclGxXoopRrB8do5",
+      "x": 3496.737394504657
+    },
+    {
+      "id": "shape:ZlHzCu1eTRUtGfRL7eP-t",
+      "x": 2896.3239439597155
+    },
+    {
+      "id": "shape:FiJaK1vJ3yaNMbROs_YvJ",
+      "x": 3631.4281096152395
+    },
+    {
+      "id": "shape:S57jztJAGAqcst6-BAE6O",
+      "x": 3029.767750797221
+    },
+    {
+      "id": "shape:BsDjDRa0DGL8DhwHOe0jM",
+      "x": 3056.7778734653484
+    },
+    {
+      "id": "shape:puC07MYqH4JzY7yx8nzj8",
+      "x": 4122.86380404896
+    },
+    {
+      "id": "shape:2pLVJaMM6WyYYY7HN1fGi",
+      "x": 4860.27659651586
+    },
+    {
+      "id": "shape:YfTM9jVmGjju81TXK1_MU",
+      "x": 3264.701206462415
+    },
+    {
+      "id": "shape:0dEIGBTW2f0ayx6zr_kuI",
+      "x": 2528.1448222299896
+    },
+    {
+      "id": "shape:AiwrbbO-cqKqqEY15Cgmc",
+      "x": 4593.026188648764
+    },
+    {
+      "id": "shape:HFadzqyaGAG9NDbTBISRG",
+      "x": 5330.438981115665
+    },
+    {
+      "id": "shape:98VwxwA9MeMKTBgGBgB1q",
+      "x": 3734.8635910622193
+    },
+    {
+      "id": "shape:7z5jMic9l13fb0F3d3X05",
+      "x": 2998.6529404779994
+    },
+    {
+      "id": "shape:9r5bkts9IayzC52OWGGKi",
+      "x": 4587.024503785711
+    },
+    {
+      "id": "shape:nqHpRFmpZ54W2fksN9VSd",
+      "x": 5324.437296252612
+    },
+    {
+      "id": "shape:CDUEiOZ-MaX0t-zfdSol7",
+      "x": 3728.861906199167
+    },
+    {
+      "id": "shape:XY2AN3Q6ZrpwZFguLeuKh",
+      "x": 2992.6512556149473
+    },
+    {
+      "id": "shape:iHNm183SCxEzJ3jaOjtE5",
+      "x": 4180.077598506063
+    },
+    {
+      "id": "shape:rxtJhOFEfV_FWrdX85myZ",
+      "x": 4917.490390972962
+    },
+    {
+      "id": "shape:nMUarfbGcJRlp4WxSN0Pe",
+      "x": 3321.9150009195173
+    },
+    {
+      "id": "shape:sBEyJqtpraw8pngc-YuX4",
+      "x": 2585.358616687092
+    },
+    {
+      "id": "shape:82WopvWyWCU140KTmxG6r",
+      "x": 4128.8915272559025
+    },
+    {
+      "id": "shape:Oya1dbEsEgZ5K78NUG--Y",
+      "x": 4866.304319722802
+    },
+    {
+      "id": "shape:soHiZXIz7oMBJJn4pzI6v",
+      "x": 3270.728929669357
+    },
+    {
+      "id": "shape:Rs6OX26A1stkBZMFA0Ft3",
+      "x": 2534.1725454369325
+    },
+    {
+      "id": "shape:a_X4sCvTlx3Hj-XTc1sX5",
+      "x": 4592.594887859723
+    },
+    {
+      "id": "shape:VMIEYphf3fa6AKVLSU9Vy",
+      "x": 5330.007680326624
+    },
+    {
+      "id": "shape:5_lFJsFc6dLpIg-Hh3Ing",
+      "x": 3734.4322902731783
+    },
+    {
+      "id": "shape:wRjOpNaG9wNqv673_WeNE",
+      "x": 2997.8759060407538
+    },
+    {
+      "id": "shape:fvyGbE-UiVnYLDGF7ECSc",
+      "x": 2632.214383660392
+    },
+    {
+      "id": "shape:eg7Fe53sPfarB6O1PQ0OS",
+      "x": 4626.994504530065
+    },
+    {
+      "id": "shape:lDZDa9iPP7BXa-GEE0g54",
+      "x": 5364.407296996966
+    },
+    {
+      "id": "shape:vCOOpV1TOo2DlgTGwBDqN",
+      "x": 3768.8319069435206
+    },
+    {
+      "id": "shape:VzAXpZSpGfdcCx_52kMEL",
+      "x": 4654.004627198192
+    },
+    {
+      "id": "shape:1-TkHUq3TyyLjOutSFI7k",
+      "x": 5391.417419665093
+    },
+    {
+      "id": "shape:tytBX_MpA79-w-2I8xnCs",
+      "x": 3795.842029611648
+    },
+    {
+      "id": "shape:etPSerL2tE5Ze6Bgiy1NG",
+      "x": 4626.708933729389
+    },
+    {
+      "id": "shape:lmuZn-tcgCQ9yBDiErFY9",
+      "x": 5364.12172619629
+    },
+    {
+      "id": "shape:OnWDnC-lXaVzsSdW7f-aC",
+      "x": 3768.5463361428447
+    },
+    {
+      "id": "shape:0FgE7U_iw1pAxsYcsPzWM",
+      "x": 3034.6548674990913
+    },
+    {
+      "id": "shape:l_iAvrFqNKkenTgvPpkxp",
+      "x": 3242.346073783259
+    },
+    {
+      "id": "shape:28NOlXBDqAsPYlan88IS_",
+      "x": 2505.7896895508347
+    },
+    {
+      "id": "shape:w4n1GGqsSu1faWTOjJiOZ",
+      "x": 4992.4731923542695
+    },
+    {
+      "id": "shape:41bfMYgx7K1Xj5zbbiMcY",
+      "x": 4478.05967422303
+    },
+    {
+      "id": "shape:zPoN6vRHUZ1doVsSkkcRs",
+      "x": 2725.2814721904015
+    },
+    {
+      "id": "shape:evTBSYklx0B3mEe5zwyDC",
+      "x": 2731.7429941672053
+    },
+    {
+      "id": "shape:5ET2adFeYeDcI1iuc8DYX",
+      "x": 2731.7429941672053
+    },
+    {
+      "id": "shape:K-XPVTly_Fb8wbMQk7DkU",
+      "x": 2731.7429941672053
+    },
+    {
+      "id": "shape:RKFh17HK622WHDTfK-iBK",
+      "x": 2731.7429941672053
+    },
+    {
+      "id": "shape:yemlFSkl7EUmYDumylrGM",
+      "x": 2731.7429941672053
+    },
+    {
+      "id": "shape:ypmGYQM8xb5w1bIcjlg_2",
+      "x": 2731.7429941672053
+    },
+    {
+      "id": "shape:QS4aElEdHZmf1-incBECR",
+      "x": 2743.1608651662555
+    },
+    {
+      "id": "shape:JE6W2aQVn9akhDLICvhK1",
+      "x": 2743.1608651662555
+    },
+    {
+      "id": "shape:XzZD-cCMN2uXffqQx6afw",
+      "x": 2743.1608651662555
+    },
+    {
+      "id": "shape:ApEITe9iMyjPu7nWm2GS0",
+      "x": 2743.1608651662555
+    },
+    {
+      "id": "shape:M97ialTKkPRaR7kWHjLpU",
+      "x": 2743.1608651662555
+    },
+    {
+      "id": "shape:HCJuhGuMFMQYihJIdrxT9",
+      "x": 2743.1608651662555
+    },
+    {
+      "id": "shape:MZUpfuG6pT-i5iWk_Fowr",
+      "x": 2977.536911832363
+    },
+    {
+      "id": "shape:9R8v_K80qcVkp4DBSHOD9",
+      "x": 3033.5213495682333
+    },
+    {
+      "id": "shape:1RcWgiocn8dnaluViBd5D",
+      "x": 2977.536911832363
+    },
+    {
+      "id": "shape:pYH-QftMq-eyf7t5LNx_7",
+      "x": 3033.5213495682333
+    },
+    {
+      "id": "shape:GXh3KYk6s0CuvWxUbiTpX",
+      "x": 2977.536911832363
+    },
+    {
+      "id": "shape:Qi9A_4dcgL3X4KygPAhDs",
+      "x": 3033.5213495682333
+    },
+    {
+      "id": "shape:6kaSjCLgYZRR4hKGumjxq",
+      "x": 3701.7888734566477
+    },
+    {
+      "id": "shape:9oabHhP2Tii-gW-ZQbYbw",
+      "x": 2970.2324343927044
+    },
+    {
+      "id": "shape:erWcVT6alZphYwGJdKZ09",
+      "x": 4564.726012881538
+    },
+    {
+      "id": "shape:eKDfm08-E-gg5uUcH1hRa",
+      "x": 5302.138805348439
+    },
+    {
+      "id": "shape:uxC5yEYxEU6trTQGxZzfS",
+      "x": 4997.773326053059
+    },
+    {
+      "id": "shape:oVvnrOg6pZL8RPB-plhzI",
+      "x": 4997.773326053059
+    },
+    {
+      "id": "shape:eZwc8Dj_fRadq51whVd9-",
+      "x": 4997.773326053059
+    },
+    {
+      "id": "shape:e1f-zcTkmrfqE7w5R5vpI",
+      "x": 4997.773326053059
+    },
+    {
+      "id": "shape:cw-nntz-GiAUfM_bZ3I8G",
+      "x": 5157.339611766187
+    },
+    {
+      "id": "shape:kLVMT0jkD6zNdwO4PZ1CO",
+      "x": 4992.4731923542695
+    },
+    {
+      "id": "shape:u3kI5_8wC3sHTWL_mB_Rb",
+      "x": 5361.403266067426
+    },
+    {
+      "id": "shape:vmvW3hWqWki7_yl3sDakM",
+      "x": 4997.17946615349
+    },
+    {
+      "id": "shape:v4XdmPp3UKR-TDXRv1mdL",
+      "x": 5368.76587991972
+    },
+    {
+      "id": "shape:bSZCsKgkmZa3M_tHcgs6E",
+      "x": 5003.275294202436
+    },
+    {
+      "id": "shape:MLHsqg78ee52qXxe4SFcM",
+      "x": 4993.024486637454
+    },
+    {
+      "id": "shape:q-7xMfIWZl4Axsqd9kmbv",
+      "x": 4996.04854896036
+    },
+    {
+      "id": "shape:cEzF5u4bORrJowOSHv1Sz",
+      "x": 5011.129690741671
+    },
+    {
+      "id": "shape:TLYF5fD7DfnMZE-ibKPf3",
+      "x": 5373.118885107233
+    },
+    {
+      "id": "shape:rMdce4371V08SP95I1N9x",
+      "x": 4995.2363583527895
+    },
+    {
+      "id": "shape:Y5p88SVmylBK7SaROC0he",
+      "x": 4993.350796483297
+    },
+    {
+      "id": "shape:v-MeZ8qlTNx1tr2FJUCbm",
+      "x": 5014.264024750088
+    },
+    {
+      "id": "shape:k1ap0peSQgg3vIV7qCsC0",
+      "x": 5010.763644189226
+    },
+    {
+      "id": "shape:JkyY1F2Q2JMn5uMbFTQUy",
+      "x": 2511.6576418597597
+    },
+    {
+      "id": "shape:onUmdFf3fw1zQsgQm62qH",
+      "x": 2548.8529543597597
+    },
+    {
+      "id": "shape:0yrdBFrfWHlBJPz2Csk2T",
+      "x": 1814.5557947576349
+    },
+    {
+      "id": "shape:43i1ZtnDVTWDfgMewYgky",
+      "x": 1851.7511072576349
+    },
+    {
+      "id": "shape:srXGfk7dC6tzmgKoH8ngF",
+      "x": 2570.802730651193
+    },
+    {
+      "id": "shape:8vTjF5j-bDnxcE7Hg8GYw",
+      "x": 3234.0544617437417
+    },
+    {
+      "id": "shape:ia7RnB3JJ3Z9h1qurfU8k",
+      "x": 4259.831620086705
+    },
+    {
+      "id": "shape:EMNAmr-cZmKssvEq2Lypk",
+      "x": 3271.2497742437417
+    },
+    {
+      "id": "shape:Eh4AsTkFHRoJ2ADv5_y2r",
+      "x": 4297.026932586705
+    },
+    {
+      "id": "shape:xXqLmQ93nD4LqHSKy9IFP",
+      "x": 3239.383205632763
+    },
+    {
+      "id": "shape:SodhqGoFlDR93kLQsKMvz",
+      "x": 4372.008431703634
+    },
+    {
+      "id": "shape:59EZsvcpKmVWk4Rf8nOVv",
+      "x": 4372.008431703634
+    },
+    {
+      "id": "shape:JttGKYHhLqh2q0FRzzpfN",
+      "x": 4559.335088077578
+    },
+    {
+      "id": "shape:Ii-CVoG5kDtgmqd39DfXb",
+      "x": 4559.335088077578
+    },
+    {
+      "id": "shape:2Dj6R-wYDxKJQDHcoxU_K",
+      "x": 3239.383205632763
+    },
+    {
+      "id": "shape:BgBGgob4hB_yRgKognXOr",
+      "x": 3368.965608304683
+    }
+  ],
+  "removed": []
+}

@@ -1,0 +1,50 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:_e8x12Sin-6MsQoGMOZK2",
+      "props": {
+        "w": 132.8125,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Brightness"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:Lmxl6vG8ysAYNHAfQk9cv",
+      "props": {
+        "w": 100.1015625,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Warmth"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

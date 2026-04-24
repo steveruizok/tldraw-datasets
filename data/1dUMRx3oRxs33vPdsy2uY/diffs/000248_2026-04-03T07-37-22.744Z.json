@@ -1,0 +1,18 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:X3km8enypCS9gaw_AwE-V",
+      "props": {
+        "segments": [
+          {
+            "type": "free",
+            "path": "AAAAAAAAAAAAAAA/ZjIAAAAAuDauLwAAADjsNQAAKTrhNgAAZjqaNQAAKTgzNwAAMzwzOQAAezTDOQAAXDOuMwAAKTQANAAAKTQpNAAAKTApNAAAKTCuLwAAri8pMAAAZi6uLwAAwy3DLQAAAAAfJQAAHyXDsQAAAABcswAAri+uswAAZjIUtgAAFDJmrgAAzTBmsgAAezB7sAAACjN7sAAAADSuswAAzTCuswAAri8psAAAKTB7sAAAHyUAtAAAri+uswAAri+uswAAri+urwAAKTApsAAACi+uswAAZi5msgAAZi5mrgAACi9mrgAAricKswAACi+urwAAri8psAAAHyVcswAAri8KrwAAri8KrwAAezCurwAAri+urwAACi+uswAACjMKswAAZi64sgAAAAAKswAA"
+          }
+        ],
+        "isComplete": true
+      }
+    }
+  ],
+  "removed": []
+}

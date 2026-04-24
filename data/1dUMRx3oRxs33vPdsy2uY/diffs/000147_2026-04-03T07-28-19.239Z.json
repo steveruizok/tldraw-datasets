@@ -1,0 +1,36 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:kxX0VR2mwTaur5kiPdr3B",
+      "x": 4417.13184121351,
+      "y": 1871.4604289257597
+    },
+    {
+      "id": "shape:syeRhP_8YkTgAKPcGCwoJ",
+      "x": 4417.13184121351,
+      "y": 1881.386737044506
+    },
+    {
+      "id": "shape:SK4qtL0I4j4_tjrtClDBw",
+      "x": 4417.13184121351,
+      "y": 1890.9476865939146
+    },
+    {
+      "id": "shape:JHjkycL0e3QuOdkzpYRTd",
+      "x": 4427.529153752968,
+      "y": 1871.3999026567428
+    },
+    {
+      "id": "shape:nzzMI2hh0bF5tLU3H2TMJ",
+      "x": 4427.529153752968,
+      "y": 1881.326210775489
+    },
+    {
+      "id": "shape:iCLYtG2k577WhUMBVPIGm",
+      "x": 4427.529153752968,
+      "y": 1890.8871603248976
+    }
+  ],
+  "removed": []
+}

@@ -1,0 +1,52 @@
+{
+  "added": [
+    {
+      "x": 401.6357098708711,
+      "y": 25.587399673286654,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:vEr_uAp8wj918wv54qGPA",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 182.0859375,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Manage books"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:MQl2GqhPzs6kOp-asZS7H",
+      "index": "a6ztu9948",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:WKgOU5VZJZdMdgdwxZr2S",
+      "x": 401.6357098708711
+    }
+  ],
+  "removed": []
+}

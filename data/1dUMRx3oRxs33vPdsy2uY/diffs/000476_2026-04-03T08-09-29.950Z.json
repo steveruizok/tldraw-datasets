@@ -1,0 +1,18 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:Eb6lpBMjj3F7qR1H9A-gE",
+      "x": 4741.890059650383,
+      "y": 1811.3972334986809
+    },
+    {
+      "id": "shape:55ecAHqmzbhaQ8LZ4pJ_5",
+      "x": 4741.890059650383,
+      "y": 2049.618787691081
+    }
+  ],
+  "removed": [
+    "shape:gYWZgZHr6p8sWJn8JKofL"
+  ]
+}

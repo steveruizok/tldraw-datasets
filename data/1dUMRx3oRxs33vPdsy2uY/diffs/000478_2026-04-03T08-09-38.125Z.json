@@ -1,0 +1,27 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:LkJygvgU0KNSmljrG60SX",
+      "y": 1847.992989001213,
+      "props": {
+        "scaleY": 1.2096529097471744
+      }
+    },
+    {
+      "id": "shape:CswG9R0oRvQxOo7y-m69u",
+      "y": 1861.5832529816928,
+      "props": {
+        "scaleY": 1.2096529097471744
+      }
+    },
+    {
+      "id": "shape:5_YeLeUzP5-LSSH5neXwT",
+      "y": 1859.8649218216574,
+      "props": {
+        "scaleY": 1.2096529097471744
+      }
+    }
+  ],
+  "removed": []
+}

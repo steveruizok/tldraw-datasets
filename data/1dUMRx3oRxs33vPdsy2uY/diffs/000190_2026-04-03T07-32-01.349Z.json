@@ -1,0 +1,42 @@
+{
+  "added": [
+    {
+      "x": 3898.5281360990884,
+      "y": 2042.0345981307837,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:Q2Se5RNzDQFzueFNkaGuT",
+      "type": "geo",
+      "props": {
+        "w": 200,
+        "h": 200,
+        "geo": "rectangle",
+        "dash": "draw",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "awLqcZDV",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

@@ -1,0 +1,16 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:ZvU8MvG-5CRjlcKY_GRFv",
+      "props": {
+        "w": 556.5952977704992,
+        "h": 784.4166423677757
+      }
+    }
+  ],
+  "removed": [
+    "binding:2HfB_BHzM5WkfBu9yTJtV",
+    "shape:HkhVOoZ7-aAYgeEPs9YjT"
+  ]
+}

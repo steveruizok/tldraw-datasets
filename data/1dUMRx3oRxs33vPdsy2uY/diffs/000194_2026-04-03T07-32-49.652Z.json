@@ -1,0 +1,83 @@
+{
+  "added": [
+    {
+      "x": 4107.72808376747,
+      "y": 2881.2387295165972,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:L9o9_vJHJQ0l7g_1M7o_Q",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 226.390625,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "bulletList",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "dir": "auto"
+                  },
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "dir": "auto"
+                      },
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "chapter name"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "dir": "auto"
+                  },
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "dir": "auto"
+                      },
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "excerpt"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "awj2N73V",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

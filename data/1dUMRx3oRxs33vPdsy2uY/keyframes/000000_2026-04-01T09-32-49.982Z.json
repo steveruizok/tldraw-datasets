@@ -1,0 +1,14 @@
+{
+  "page:page": {
+    "id": "page:page",
+    "name": "Page 1",
+    "index": "a1",
+    "typeName": "page"
+  },
+  "document:document": {
+    "gridSize": 10,
+    "name": "Wed 10:32 AM",
+    "id": "document:document",
+    "typeName": "document"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:xSJzFaQXrdtAyGvN3BdAu",
+      "props": {
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Author of book"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:3Wny2msF60CLSBzYwV51J",
+      "y": 2755.5286389764233
+    },
+    {
+      "id": "shape:wt2vOj7qF0B7fj9eSgiA7",
+      "y": 2731.6490395972764
+    }
+  ],
+  "removed": []
+}

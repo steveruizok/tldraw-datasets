@@ -1,0 +1,21 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:3Wny2msF60CLSBzYwV51J",
+      "props": {
+        "points": {
+          "a1": {
+            "x": 1.2993878529579717,
+            "y": 61.600176215033684
+          }
+        }
+      }
+    },
+    {
+      "id": "shape:wt2vOj7qF0B7fj9eSgiA7",
+      "y": 2787.9228828291525
+    }
+  ],
+  "removed": []
+}

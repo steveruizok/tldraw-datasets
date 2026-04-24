@@ -1,0 +1,51 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:IhB95MvTOPA5zXNN1u9lY",
+      "x": 1066.3325028092331,
+      "props": {
+        "w": 228.546875,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Change dictionary"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape:2vFFVPHYefXz34XpiRVJ0",
+      "props": {
+        "w": 325.5078125,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "View dictionary entry for "
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

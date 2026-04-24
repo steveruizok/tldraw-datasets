@@ -1,0 +1,96 @@
+{
+  "added": [
+    {
+      "x": 3318.0748084692345,
+      "y": 1790.8289445557996,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:GXTVvOtaGHfV5iUDAewwL",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 56.0625,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Font"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "aHsjjH1V",
+      "typeName": "shape"
+    },
+    {
+      "x": 3318.0748084692345,
+      "y": 1834.5663808165345,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:Inpd6e140PosMcCqerqzr",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "m",
+        "w": 50.5859375,
+        "font": "draw",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "attrs": {
+            "dir": "auto"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Size"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "aI1G099V",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:z3Wu1WaA2o8BjNY7rZDUO",
+      "y": 1776.0810787655043,
+      "props": {
+        "h": 139.1554293039328
+      }
+    }
+  ],
+  "removed": []
+}

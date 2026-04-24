@@ -1,0 +1,48 @@
+{
+  "added": [
+    {
+      "x": 1255.3619561300009,
+      "y": 2727.7215410517556,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "id": "shape:3-5kOdHPeXsA6KCuqUeow",
+      "type": "frame",
+      "props": {
+        "w": 2.731664035536596,
+        "h": 2.2240687624298516,
+        "name": "",
+        "color": "black"
+      },
+      "parentId": "page:page",
+      "index": "b2kbTU3nl",
+      "typeName": "shape"
+    }
+  ],
+  "updated": [
+    {
+      "id": "shape:QxO7zgxy6Tl-gE7TPFIQA",
+      "y": 2711.636768645142,
+      "props": {
+        "w": 115.6796875,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "All books"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

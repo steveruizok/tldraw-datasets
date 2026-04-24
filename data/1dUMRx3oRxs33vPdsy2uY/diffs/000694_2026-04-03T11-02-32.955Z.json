@@ -1,0 +1,20 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "binding:__vDkFknPrlTarz6Ab800",
+      "toId": "shape:zms1JF826g1X0N8FpoWY7",
+      "props": {
+        "normalizedAnchor": {
+          "x": 0.23492672341212334,
+          "y": 0.6787579941410233
+        }
+      }
+    },
+    {
+      "id": "shape:jQU-e5d4HOApJj8hs6f-R",
+      "index": "aCzneanrO"
+    }
+  ],
+  "removed": []
+}

@@ -1,0 +1,114 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:gYWZgZHr6p8sWJn8JKofL",
+      "x": 4682.574537636961,
+      "y": 2050.148672942791,
+      "props": {
+        "w": 259.7421875,
+        "richText": {
+          "content": [
+            {
+              "type": "bulletList",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "dir": "auto"
+                  },
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "dir": "auto"
+                      },
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "Contents"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "bulletList",
+                      "attrs": {
+                        "dir": "auto"
+                      },
+                      "content": [
+                        {
+                          "type": "listItem",
+                          "attrs": {
+                            "dir": "auto"
+                          },
+                          "content": [
+                            {
+                              "type": "paragraph",
+                              "attrs": {
+                                "dir": "auto"
+                              },
+                              "content": [
+                                {
+                                  "type": "text",
+                                  "text": "TOC"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "listItem",
+                          "attrs": {
+                            "dir": "auto"
+                          },
+                          "content": [
+                            {
+                              "type": "paragraph",
+                              "attrs": {
+                                "dir": "auto"
+                              },
+                              "content": [
+                                {
+                                  "type": "text",
+                                  "text": "Annotations"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "listItem",
+                          "attrs": {
+                            "dir": "auto"
+                          },
+                          "content": [
+                            {
+                              "type": "paragraph",
+                              "attrs": {
+                                "dir": "auto"
+                              },
+                              "content": [
+                                {
+                                  "type": "text",
+                                  "text": "Search"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

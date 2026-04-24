@@ -1,0 +1,27 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:Ii-CVoG5kDtgmqd39DfXb",
+      "props": {
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "dir": "auto"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Show typeography adjustments"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "removed": []
+}

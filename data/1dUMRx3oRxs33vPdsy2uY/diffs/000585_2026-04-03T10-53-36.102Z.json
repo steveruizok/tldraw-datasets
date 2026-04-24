@@ -1,0 +1,21 @@
+{
+  "added": [],
+  "updated": [
+    {
+      "id": "shape:D8bM_r8p8M8D9ya3tH1Hd",
+      "x": 341.9827656607147,
+      "y": 2013.5018725726284,
+      "parentId": "page:page",
+      "index": "b1b6umzYG"
+    }
+  ],
+  "removed": [
+    "shape:7eh5sYHTpR7zvvBH9gX3v",
+    "shape:gjV2NCkmVLDnT8B4wSh-G",
+    "shape:fAzTGinEegzMoBfOprpL8",
+    "shape:7C4oWyP4ZeJpQB0Xnfxdb",
+    "shape:WD573vIZ1tfc8UOHSeP2T",
+    "shape:tSEeg_sNgmTxaFPa9OTzJ",
+    "shape:vJHniFIyYygja1R9MRob8"
+  ]
+}
