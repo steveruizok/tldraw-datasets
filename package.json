@@ -8,6 +8,7 @@
 		"cli": "tsx bin/cli.ts",
 		"build-diffs": "tsx bin/build-diffs.ts",
 		"build-keyframes": "tsx bin/build-keyframes.ts",
+		"build-rectangles-dataset": "tsx bin/build-rectangles-dataset.ts",
 		"clean-snapshots": "tsx bin/clean-snapshots.ts",
 		"render-screenshots": "tsx bin/render-screenshots.ts",
 		"build-thumbnails": "tsx bin/build-thumbnails.ts",

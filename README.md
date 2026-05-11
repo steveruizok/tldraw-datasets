@@ -116,6 +116,58 @@ yarn reconstruct --room <roomId> [--ts <ts>] [--out <path>]
 # Empty-diff frames are satisfied by copying the previous PNG.
 yarn render-screenshots --room <roomId> [--limit <N>] [--from <ts>] \
                         [--skip-existing] [--no-skip-empty-diffs]
+
+# Generate a synthetic rectangle-localization dataset.
+yarn build-rectangles-dataset --count=1000 --out=data/synthetic-rectangles
+```
+
+## Synthetic rectangle dataset
+
+`yarn build-rectangles-dataset` creates rendered tldraw screenshots containing 1-10
+unfilled rectangle shapes plus exact labels for each rectangle. It uses the same
+Playwright/Vite renderer as the room screenshot pipeline, but renders fixed page
+bounds so the scale from page units to screen pixels is explicit.
+
+Output layout:
+
+```text
+data/synthetic-rectangles/
+  images/       rendered PNG screenshots
+  snapshots/    clean id-keyed tldraw snapshots used to render each image
+  labels.jsonl  one row per image
+  metadata.json generator settings and label notes
+```
+
+Each `labels.jsonl` row contains:
+
+```jsonc
+{
+  "image": "images/000000.png",
+  "snapshot": "snapshots/000000.json",
+  "pageBounds": { "x": 0, "y": 0, "w": 1024, "h": 768 },
+  "origin": { "x": 0, "y": 0 },
+  "scale": 1,
+  "scaleX": 1,
+  "scaleY": 1,
+  "shapes": [
+    {
+      "type": "geo",
+      "geo": "rectangle",
+      "bbox": { "x": 100, "y": 80, "w": 240, "h": 160 },
+      "screen_bbox": { "x": 100, "y": 80, "w": 240, "h": 160 },
+      "fill": "none",
+      "z": 0
+    }
+  ]
+}
+```
+
+Useful options:
+
+```bash
+yarn build-rectangles-dataset --count=10000 --seed=7 \
+  --page-width=1024 --page-height=768 --scale=1 \
+  --min-rects=1 --max-rects=10 --overlap-rate=0.35
 ```
 
 ## Rendering internals
