@@ -2,6 +2,8 @@
 
 Snapshot history datasets from tldraw rooms, with tools to diff, reconstruct, and render them back to PNGs.
 
+Browse and download the dataset on [Hugging Face](https://huggingface.co/datasets/steveruizoktldraw/tldraw-datasets).
+
 Each room under `data/<roomId>/` is a single editing session captured as a sequence of periodic JSON snapshots. You can use this repo as a static dataset (the raw snapshots + rendered PNGs are checked in) or as a workbench (regenerate diffs and screenshots with the included scripts).
 
 ## Layout
